@@ -16,6 +16,7 @@ Run: streamlit run app.py
 import streamlit as st
 import numpy as np
 import cv2
+cv2.setNumThreads(2)
 import os
 _APP_DIR = os.path.dirname(os.path.abspath(__file__))
 if os.getcwd() != _APP_DIR:
@@ -135,17 +136,6 @@ def nav(page):
 # PIPELINE LOADER
 # ══════════════════════════════════════════════════════════════════════════════
 @st.cache_resource(show_spinner=False)
-@st.cache_resource(show_spinner="Loading trained DeepGuard AI 2.0 models...")
-def _load_cached_pipeline(model_path_str: str):
-    import torch
-    try:
-        torch.set_num_threads(1)
-    except Exception:
-        pass
-    from lstm_inference import DeepfakePipeline
-    return DeepfakePipeline(model_path_str)
-
-
 def get_pipeline():
     from pathlib import Path
     base_dir = Path(__file__).resolve().parent
@@ -166,7 +156,14 @@ def get_pipeline():
         st.error(f"❌ {msg}")
         return None
     try:
-        return _load_cached_pipeline(str(model_path))
+        import torch
+        torch.set_num_threads(2)
+        try:
+            torch.set_num_interop_threads(1)
+        except RuntimeError:
+            pass
+        from lstm_inference import DeepfakePipeline
+        return DeepfakePipeline(str(model_path))
     except Exception as e:
         logger.error("Pipeline load error: %s", e)
         st.error(f"❌ Pipeline failed to load: {e}")
@@ -221,6 +218,7 @@ def _bootstrap_model():
                "Train on real data for actual performance.")
 
 
+@st.cache_data(ttl=3600, show_spinner=False)
 def load_real_metrics():
     """
     Purpose : Load metrics from training_metadata.json — always returns real values.
