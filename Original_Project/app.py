@@ -136,10 +136,19 @@ def nav(page):
 # ══════════════════════════════════════════════════════════════════════════════
 @st.cache_resource(show_spinner=False)
 def get_pipeline():
-    from lstm_training import BEST_MODEL_PATH
-    if not os.path.exists(BEST_MODEL_PATH):
+    from pathlib import Path
+    base_dir = Path(__file__).resolve().parent
+    model_path = base_dir / "best_lstm_model.pth"
+    exists = model_path.exists()
+    size_mb = (model_path.stat().st_size / (1024 * 1024)) if exists else 0.0
+    logger.info(
+        "get_pipeline diagnostics | cwd=%s | base_dir=%s | model_path=%s | exists=%s | size=%.2f MB",
+        os.getcwd(), base_dir, model_path, exists, size_mb,
+    )
+    if not exists:
         msg = (
-            f"Trained model checkpoint not found at '{BEST_MODEL_PATH}'. "
+            f"Trained model checkpoint not found at '{model_path}'. "
+            f"(cwd={os.getcwd()}, base_dir={base_dir}). "
             "Synthetic demo fallback is disabled in production."
         )
         logger.error(msg)
@@ -147,7 +156,7 @@ def get_pipeline():
         return None
     try:
         from lstm_inference import DeepfakePipeline
-        return DeepfakePipeline(BEST_MODEL_PATH)
+        return DeepfakePipeline(str(model_path))
     except Exception as e:
         logger.error("Pipeline load error: %s", e)
         st.error(f"❌ Pipeline failed to load: {e}")
