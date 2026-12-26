@@ -135,6 +135,17 @@ def nav(page):
 # PIPELINE LOADER
 # ══════════════════════════════════════════════════════════════════════════════
 @st.cache_resource(show_spinner=False)
+@st.cache_resource(show_spinner="Loading trained DeepGuard AI 2.0 models...")
+def _load_cached_pipeline(model_path_str: str):
+    import torch
+    try:
+        torch.set_num_threads(1)
+    except Exception:
+        pass
+    from lstm_inference import DeepfakePipeline
+    return DeepfakePipeline(model_path_str)
+
+
 def get_pipeline():
     from pathlib import Path
     base_dir = Path(__file__).resolve().parent
@@ -155,8 +166,7 @@ def get_pipeline():
         st.error(f"❌ {msg}")
         return None
     try:
-        from lstm_inference import DeepfakePipeline
-        return DeepfakePipeline(str(model_path))
+        return _load_cached_pipeline(str(model_path))
     except Exception as e:
         logger.error("Pipeline load error: %s", e)
         st.error(f"❌ Pipeline failed to load: {e}")
