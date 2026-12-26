@@ -17,6 +17,9 @@ import streamlit as st
 import numpy as np
 import cv2
 import os
+_APP_DIR = os.path.dirname(os.path.abspath(__file__))
+if os.getcwd() != _APP_DIR:
+    os.chdir(_APP_DIR)
 import time
 import logging
 import traceback
