@@ -774,12 +774,42 @@ def page_detect(user):
 
     if st.session_state.get("video_bytes"):
         st.markdown("---")
+        from multi_model_inference import MODEL_CONFIGS
+        model_options = [
+            "EfficientNet-B0 — Hyperparameter Optimized",
+            "ResNet18 — Hyperparameter Optimized",
+            "ResNet50 — Hyperparameter Optimized",
+            "Compare All Three Models",
+            "ResNet18 — Baseline",
+        ]
+        selected_model = st.selectbox(
+            "🧠 Select Detection Model",
+            model_options,
+            index=0,
+            key="selected_detection_model",
+        )
+        if selected_model != "Compare All Three Models":
+            cfg = MODEL_CONFIGS[selected_model]
+            with st.expander(f"⚙️ {cfg['short_name']} Configuration & Saved Evaluation", expanded=False):
+                st.markdown(
+                    f"**Backbone:** `{cfg['backbone']}` ({cfg['feature_dim']}-D features) | "
+                    f"**Trial:** `{cfg['trial_id']}` | **Checkpoint:** `{cfg['checkpoint'].name}`"
+                )
+                if cfg["eval_metrics"]:
+                    st.caption(cfg["eval_note"])
+                    cols = st.columns(len(cfg["eval_metrics"]))
+                    for col, (k, v) in zip(cols, cfg["eval_metrics"].items()):
+                        col.metric(k, v)
+
         show = st.toggle("🔍 Show Full Processing Steps (all 16 frames + CNN + LSTM)",
                           value=True)
         st.session_state["show_steps"] = show
         if st.button("🛡️ ANALYSE FOR DEEPFAKE", type="primary",
                      use_container_width=True):
-            _run_detection(user, show_steps=show)
+            if selected_model == "Compare All Three Models":
+                _run_multi_model_comparison(user)
+            else:
+                _run_detection(user, show_steps=show, model_key=selected_model)
 
 
 def _render_video_metadata(vi, fname):
@@ -807,10 +837,41 @@ def _render_video_metadata(vi, fname):
     st.caption("Optimal range: 720p – 1080p")
 
 
-def _run_detection(user, show_steps=True):
-    pipeline = get_pipeline()
-    if not pipeline:
-        st.error("❌ Pipeline failed to load.")
+def _run_multi_model_comparison(user):
+    from multi_model_inference import run_all_three_models, MODEL_CONFIGS
+    import pandas as pd
+    vbytes = st.session_state["video_bytes"]
+    with st.spinner("Running EfficientNet-B0, ResNet18 Trial 24, and ResNet50 Trial 21 sequentially..."):
+        results = run_all_three_models(vbytes)
+
+    st.markdown("<div class='dg-section'>📊 MULTI-MODEL COMPARISON</div>", unsafe_allow_html=True)
+    rows = []
+    for r in results:
+        rows.append({
+            "Model": r.get("backbone", r.get("model_key")),
+            "Optimized Trial": r.get("trial_id", ""),
+            "Prediction": r.get("prediction", "ERROR"),
+            "Real Probability": f"{r.get('real_probability', 0.0)*100:.1f}%" if not r.get("error") else "N/A",
+            "Fake Probability": f"{r.get('fake_probability', 0.0)*100:.1f}%" if not r.get("error") else "N/A",
+            "Confidence": f"{r.get('confidence', 0.0)*100:.1f}%" if not r.get("error") else "N/A",
+            "Threshold": f"{r.get('threshold', 0.5):.3f}" if not r.get("error") else "N/A",
+            "Inference Time": f"{r.get('inference_time_s', 0.0):.2f}s",
+        })
+    st.dataframe(pd.DataFrame(rows), use_container_width=True, hide_index=True)
+
+    valid_preds = [r["prediction"] for r in results if r.get("prediction") in ("REAL", "FAKE")]
+    if len(set(valid_preds)) == 1 and valid_preds:
+        st.info(f"🤝 All {len(valid_preds)} models agree on **{valid_preds[0]}** for this video.")
+    elif valid_preds:
+        st.warning(f"⚖️ Models disagree ({', '.join(valid_preds)}). Review individual probabilities and thresholds above.")
+
+
+def _run_detection(user, show_steps=True, model_key="EfficientNet-B0 — Hyperparameter Optimized"):
+    from multi_model_inference import load_pipeline_for_model
+    try:
+        pipeline = load_pipeline_for_model(model_key)
+    except Exception as e:
+        st.error(f"❌ Pipeline failed to load ({model_key}): {e}")
         return
 
     vbytes = st.session_state["video_bytes"]
