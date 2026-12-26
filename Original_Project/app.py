@@ -776,6 +776,7 @@ def page_detect(user):
         st.markdown("---")
         from multi_model_inference import MODEL_CONFIGS
         model_options = [
+            "Calibrated Ensemble (3-Model)",
             "EfficientNet-B0 — Hyperparameter Optimized",
             "ResNet18 — Hyperparameter Optimized",
             "ResNet50 — Hyperparameter Optimized",
@@ -788,7 +789,7 @@ def page_detect(user):
             index=0,
             key="selected_detection_model",
         )
-        if selected_model != "Compare All Three Models":
+        if selected_model not in ("Compare All Three Models", "Calibrated Ensemble (3-Model)"):
             cfg = MODEL_CONFIGS[selected_model]
             with st.expander(f"⚙️ {cfg['short_name']} Configuration & Saved Evaluation", expanded=False):
                 st.markdown(
@@ -808,6 +809,8 @@ def page_detect(user):
                      use_container_width=True):
             if selected_model == "Compare All Three Models":
                 _run_multi_model_comparison(user)
+            elif selected_model == "Calibrated Ensemble (3-Model)":
+                _run_calibrated_ensemble_ui(user)
             else:
                 _run_detection(user, show_steps=show, model_key=selected_model)
 
@@ -835,6 +838,35 @@ def _render_video_metadata(vi, fname):
     else:           q, qc = "Low Quality",     "🔴"
     st.markdown(f"**🎥 Quality:** {qc} {q}")
     st.caption("Optimal range: 720p – 1080p")
+
+
+def _run_calibrated_ensemble_ui(user):
+    from multi_model_inference import run_calibrated_ensemble
+    import pandas as pd
+    vbytes = st.session_state["video_bytes"]
+    with st.spinner("Running Calibrated 3-Model Ensemble (0.60 EfficientNet-B0 + 0.20 ResNet18 + 0.20 ResNet50)..."):
+        ens = run_calibrated_ensemble(vbytes)
+    if ens.get("error"):
+        st.error(f"⚠️ Ensemble error: {ens['error']}")
+        return
+    pred = ens["prediction"]
+    if pred == "INCONCLUSIVE":
+        st.warning(f"⚖️ **INCONCLUSIVE** (Uncertain margin: |P(FAKE) - 0.380| = {ens['margin']:.3f} < 0.050)")
+    elif pred == "FAKE":
+        st.error(f"⚠️ **FAKE** — Ensemble P(FAKE): {ens['fake_probability']*100:.1f}% (Threshold: 0.380)")
+    else:
+        st.success(f"✅ **REAL** — Ensemble P(REAL): {ens['real_probability']*100:.1f}% (Threshold: 0.380)")
+    rows = [
+        {
+            "Model": r.get("backbone"),
+            "Prediction": r.get("prediction"),
+            "P(REAL)": f"{r.get('real_probability', 0)*100:.1f}%",
+            "P(FAKE)": f"{r.get('fake_probability', 0)*100:.1f}%",
+            "Threshold": f"{r.get('threshold', 0.5):.3f}",
+        }
+        for r in ens["sub_results"]
+    ]
+    st.dataframe(pd.DataFrame(rows), use_container_width=True, hide_index=True)
 
 
 def _run_multi_model_comparison(user):

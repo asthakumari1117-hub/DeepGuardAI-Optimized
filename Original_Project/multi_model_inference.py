@@ -236,3 +236,40 @@ def run_all_three_models(video_bytes: bytes) -> List[Dict[str, Any]]:
                 "inference_time_s": 0.0,
             })
     return results
+
+
+def run_calibrated_ensemble(video_bytes: bytes) -> Dict[str, Any]:
+    """
+    Validation-calibrated 3-model weighted ensemble:
+      0.60 * EfficientNet-B0 + 0.20 * ResNet18 + 0.20 * ResNet50
+    Threshold: 0.380 (selected on validation split only).
+    Returns INCONCLUSIVE when |P(FAKE) - 0.380| < 0.05.
+    """
+    results = run_all_three_models(video_bytes)
+    by_key = {r["model_key"]: r for r in results if not r.get("error")}
+    if len(by_key) < 3:
+        return {"prediction": "ERROR", "error": "One or more ensemble models failed to run.", "sub_results": results}
+
+    p_eff = by_key["EfficientNet-B0 — Hyperparameter Optimized"]["fake_probability"]
+    p_r18 = by_key["ResNet18 — Hyperparameter Optimized"]["fake_probability"]
+    p_r50 = by_key["ResNet50 — Hyperparameter Optimized"]["fake_probability"]
+
+    fake_p = 0.60 * p_eff + 0.20 * p_r18 + 0.20 * p_r50
+    real_p = 1.0 - fake_p
+    thr = 0.380
+    margin = abs(fake_p - thr)
+
+    if margin < 0.05:
+        pred = "INCONCLUSIVE"
+    else:
+        pred = "FAKE" if fake_p >= thr else "REAL"
+
+    return {
+        "prediction": pred,
+        "fake_probability": float(fake_p),
+        "real_probability": float(real_p),
+        "confidence": float(max(fake_p, real_p)),
+        "threshold": thr,
+        "margin": float(margin),
+        "sub_results": results,
+    }
