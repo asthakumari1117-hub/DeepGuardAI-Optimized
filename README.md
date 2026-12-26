@@ -1,5 +1,7 @@
 # 🛡️ DeepGuard AI 2.0 — Hyperparameter Optimized Deepfake Detection
 
+🚀 **Live App:** [https://deepguardai1102.streamlit.app](https://deepguardai1102.streamlit.app)
+
 An advanced deepfake video detection framework developed at **C-DAC Mohali** and extended through **three additional months of intensive research, experimentation, and automated hyperparameter optimization** using **ResNet18**, **ResNet50**, **EfficientNet-B0**, **BiLSTM**, **Bahdanau Attention**, **Ray Tune**, and **Optuna**.
 
 ---
