@@ -1,0 +1,28 @@
+{
+  "trial_number": 3,
+  "balanced_accuracy": 0.6433019035758761,
+  "hyperparameters": {
+    "hidden_dim": 352,
+    "num_layers": 1,
+    "dropout": 0.5,
+    "attn_units": 416,
+    "activation": "relu",
+    "lr": 0.0008353610755311764,
+    "weight_decay": 1.5030900645056805e-05,
+    "optimizer": "RMSprop",
+    "scheduler": "StepLR",
+    "epochs": 55
+  },
+  "metrics": {
+    "balanced_accuracy": 0.6433019035758761,
+    "best_epoch": 5,
+    "epochs_run": 17,
+    "f1": 0.5970149253731343,
+    "precision": 0.7017543859649122,
+    "recall": 0.5194805194805194,
+    "temperature": 1.0400490760803223,
+    "threshold": 0.49491525423728816,
+    "training_time_sec": 72.09688115119934,
+    "val_accuracy": 0.64
+  }
+}

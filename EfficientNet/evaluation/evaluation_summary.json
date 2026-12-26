@@ -1,0 +1,24 @@
+{
+  "Accuracy": 0.6833333333333333,
+  "Balanced Accuracy": 0.6883561643835616,
+  "Precision": 0.8105263157894737,
+  "Recall": 0.5,
+  "F1 Score": 0.6184738955823293,
+  "ROC-AUC": 0.7708148016367194,
+  "Confusion Matrix": [
+    [
+      128,
+      18
+    ],
+    [
+      77,
+      77
+    ]
+  ],
+  "TP": 77,
+  "TN": 128,
+  "FP": 18,
+  "FN": 77,
+  "Number of REAL videos": 146,
+  "Number of FAKE videos": 154
+}

@@ -1,0 +1,109 @@
+==============================================================================
+DEEPGUARD AI v2 - ResNet18 PIPELINE HYPERPARAMETER TUNING REPORT
+==============================================================================
+
+ENVIRONMENT
+------------------------------------------------------------------------------
+Python version   : 3.10.11
+PyTorch version  : 2.12.0+cpu
+Optuna version   : 4.9.0
+Platform         : Windows-10-10.0.26200-SP0
+Processor        : AMD64 Family 23 Model 104 Stepping 1, AuthenticAMD
+CPU core count   : 12
+CUDA available   : False
+Total tuning time: 0.28 hours (1014.6 s)
+
+BEST TRIAL
+------------------------------------------------------------------------------
+Trial number         : 3
+Balanced accuracy     : 0.6433
+  hidden_dim     : 352
+  num_layers     : 1
+  dropout        : 0.5
+  attn_units     : 416
+  activation     : relu
+  lr             : 0.0008353610755311764
+  weight_decay   : 1.5030900645056805e-05
+  optimizer      : RMSprop
+  scheduler      : StepLR
+  epochs         : 55
+Recorded metrics:
+  balanced_accuracy   : 0.6433019035758761
+  best_epoch          : 5
+  epochs_run          : 17
+  f1                  : 0.5970149253731343
+  precision           : 0.7017543859649122
+  recall              : 0.5194805194805194
+  temperature         : 1.0400490760803223
+  threshold           : 0.49491525423728816
+  training_time_sec   : 72.09688115119934
+  val_accuracy        : 0.64
+
+TOP 10 TRIALS
+------------------------------------------------------------------------------
+Rank  1 | Trial    3 | BalAcc=0.6433 Acc=0.6400 P=0.7018 R=0.5195 F1=0.5970
+          hidden=352 layers=1 dropout=0.5 attn_units=416 activation=relu
+          lr=8.35e-04 wd=1.50e-05 optimizer=RMSprop scheduler=StepLR epochs=55
+          threshold=0.495 temperature=1.040 train_time=72.1s file=model_rank1_balacc0.6433_valacc0.6400_trial3_epoch5.pth
+
+Rank  2 | Trial   21 | BalAcc=0.6426 Acc=0.6400 P=0.6885 R=0.5455 F1=0.6087
+          hidden=160 layers=1 dropout=0.30000000000000004 attn_units=384 activation=relu
+          lr=8.00e-04 wd=8.72e-04 optimizer=Adam scheduler=StepLR epochs=65
+          threshold=0.454 temperature=1.072 train_time=29.7s file=model_rank2_balacc0.6426_valacc0.6400_trial21_epoch4.pth
+
+Rank  3 | Trial   24 | BalAcc=0.6318 Acc=0.6333 P=0.6310 R=0.6883 F1=0.6584
+          hidden=128 layers=2 dropout=0.2 attn_units=320 activation=relu
+          lr=4.76e-04 wd=8.61e-04 optimizer=Adam scheduler=StepLR epochs=70
+          threshold=0.505 temperature=1.160 train_time=51.8s file=model_rank3_balacc0.6318_valacc0.6333_trial24_epoch9.pth
+
+Rank  4 | Trial   11 | BalAcc=0.6288 Acc=0.6300 P=0.6303 R=0.6753 F1=0.6520
+          hidden=128 layers=2 dropout=0.25 attn_units=192 activation=relu
+          lr=8.62e-04 wd=1.64e-04 optimizer=RMSprop scheduler=CosineAnnealingLR epochs=55
+          threshold=0.546 temperature=1.087 train_time=39.1s file=model_rank4_balacc0.6288_valacc0.6300_trial11_epoch7.pth
+
+Rank  5 | Trial   18 | BalAcc=0.6197 Acc=0.6167 P=0.6667 R=0.5065 F1=0.5756
+          hidden=192 layers=1 dropout=0.30000000000000004 attn_units=384 activation=relu
+          lr=7.60e-04 wd=9.38e-04 optimizer=Adam scheduler=StepLR epochs=65
+          threshold=0.495 temperature=1.096 train_time=32.7s file=model_rank5_balacc0.6197_valacc0.6167_trial18_epoch5.pth
+
+Rank  6 | Trial   23 | BalAcc=0.6163 Acc=0.6167 P=0.6258 R=0.6299 F1=0.6278
+          hidden=160 layers=1 dropout=0.25 attn_units=512 activation=relu
+          lr=6.69e-04 wd=1.68e-04 optimizer=Adam scheduler=StepLR epochs=50
+          threshold=0.505 temperature=1.168 train_time=37.2s file=model_rank6_balacc0.6163_valacc0.6167_trial23_epoch9.pth
+
+Rank  7 | Trial    8 | BalAcc=0.6145 Acc=0.6133 P=0.6377 R=0.5714 F1=0.6027
+          hidden=128 layers=3 dropout=0.25 attn_units=160 activation=silu
+          lr=2.10e-04 wd=1.09e-04 optimizer=RMSprop scheduler=CosineAnnealingLR epochs=50
+          threshold=0.556 temperature=1.157 train_time=57.3s file=model_rank7_balacc0.6145_valacc0.6133_trial8_epoch6.pth
+
+Rank  8 | Trial    1 | BalAcc=0.6143 Acc=0.6133 P=0.6357 R=0.5779 F1=0.6054
+          hidden=224 layers=3 dropout=0.25 attn_units=192 activation=relu
+          lr=2.32e-04 wd=8.17e-05 optimizer=Adam scheduler=StepLR epochs=45
+          threshold=0.505 temperature=1.149 train_time=118.7s file=model_rank8_balacc0.6143_valacc0.6133_trial1_epoch6.pth
+
+Rank  9 | Trial    2 | BalAcc=0.6112 Acc=0.6100 P=0.6350 R=0.5649 F1=0.5979
+          hidden=128 layers=4 dropout=0.5 attn_units=448 activation=silu
+          lr=2.76e-04 wd=1.75e-05 optimizer=RMSprop scheduler=ReduceLROnPlateau epochs=60
+          threshold=0.373 temperature=1.183 train_time=75.2s file=model_rank9_balacc0.6112_valacc0.6100_trial2_epoch8.pth
+
+Rank 10 | Trial    4 | BalAcc=0.5576 Acc=0.5600 P=0.5618 R=0.6494 F1=0.6024
+          hidden=224 layers=3 dropout=0.15000000000000002 attn_units=448 activation=gelu
+          lr=1.58e-04 wd=1.03e-05 optimizer=Adam scheduler=CosineAnnealingLR epochs=45
+          threshold=0.700 temperature=1.195 train_time=145.8s file=model_rank10_balacc0.5576_valacc0.5600_trial4_epoch11.pth
+
+HYPERPARAMETER IMPORTANCE (fANOVA)
+------------------------------------------------------------------------------
+  epochs         : 0.2467
+  num_layers     : 0.1855
+  lr             : 0.1665
+  hidden_dim     : 0.1065
+  activation     : 0.0928
+  scheduler      : 0.0771
+  dropout        : 0.0750
+  weight_decay   : 0.0312
+  optimizer      : 0.0095
+  attn_units     : 0.0092
+
+==============================================================================
+END OF REPORT
+==============================================================================

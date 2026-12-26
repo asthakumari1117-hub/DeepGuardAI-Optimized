@@ -1,0 +1,484 @@
+2026-07-15 00:17:06,338  INFO      Loaded features (2000, 16, 1280), labels (2000,)
+2026-07-15 00:17:06,840  INFO      Dataset: 1400 samples | real=697 fake=703 | augment=True
+2026-07-15 00:17:06,955  INFO      Dataset: 300 samples | real=146 fake=154 | augment=False
+2026-07-15 00:17:07,036  INFO      Dataset: 300 samples | real=157 fake=143 | augment=False
+2026-07-15 00:17:07,043  INFO      Optuna tuning running on CPU. Train=1400 Val=300
+2026-07-15 00:17:08,823  INFO      Starting Optuna search: 10 trials requested.
+2026-07-15 00:19:11,949  INFO        Epoch  10 | bal_acc=0.6123 acc=0.607 f1=0.512
+2026-07-15 00:20:07,415  INFO        Epoch  15 | bal_acc=0.6047 acc=0.603 f1=0.588
+2026-07-15 00:21:02,870  INFO        Epoch  20 | bal_acc=0.5929 acc=0.593 f1=0.606
+2026-07-15 00:21:57,024  INFO        Epoch  25 | bal_acc=0.5674 acc=0.567 f1=0.561
+2026-07-15 00:22:51,093  INFO        Epoch  30 | bal_acc=0.5869 acc=0.587 f1=0.589
+2026-07-15 00:23:01,985  INFO      Early stopping triggered at epoch 31.
+2026-07-15 00:23:02,565  INFO      Threshold: 0.485 (balanced_acc=0.6498)
+2026-07-15 00:23:02,565  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 00:23:02,604  INFO      Training done in 350.0s | best_bal_acc=0.6498 | threshold=0.485 | temp=1.000
+2026-07-15 00:23:42,737  INFO        Epoch  10 | bal_acc=0.6039 acc=0.607 f1=0.649
+2026-07-15 00:24:02,849  INFO        Epoch  15 | bal_acc=0.5338 acc=0.540 f1=0.631
+2026-07-15 00:24:22,440  INFO        Epoch  20 | bal_acc=0.6161 acc=0.613 f1=0.577
+2026-07-15 00:24:43,517  INFO        Epoch  25 | bal_acc=0.5720 acc=0.573 f1=0.600
+2026-07-15 00:24:51,445  INFO      Early stopping triggered at epoch 27.
+2026-07-15 00:24:51,651  INFO      Threshold: 0.485 (balanced_acc=0.6316)
+2026-07-15 00:24:51,651  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 00:24:51,663  INFO      Training done in 108.9s | best_bal_acc=0.6284 | threshold=0.485 | temp=1.000
+2026-07-15 00:25:56,878  INFO        Epoch  10 | bal_acc=0.5447 acc=0.543 f1=0.526
+2026-07-15 00:26:29,390  INFO        Epoch  15 | bal_acc=0.5443 acc=0.543 f1=0.532
+2026-07-15 00:27:02,848  INFO        Epoch  20 | bal_acc=0.5541 acc=0.557 f1=0.601
+2026-07-15 00:27:35,823  INFO        Epoch  25 | bal_acc=0.5750 acc=0.573 f1=0.552
+2026-07-15 00:28:11,433  INFO        Epoch  30 | bal_acc=0.5781 acc=0.577 f1=0.561
+2026-07-15 00:29:18,326  INFO        Epoch  40 | bal_acc=0.5671 acc=0.567 f1=0.567
+2026-07-15 00:29:53,511  INFO        Epoch  45 | bal_acc=0.6030 acc=0.603 f1=0.615
+2026-07-15 00:29:53,513  INFO      Early stopping triggered at epoch 45.
+2026-07-15 00:29:53,925  INFO      Threshold: 0.576 (balanced_acc=0.6253)
+2026-07-15 00:29:53,925  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 00:29:53,953  INFO      Training done in 302.1s | best_bal_acc=0.6107 | threshold=0.576 | temp=1.000
+2026-07-15 00:31:02,424  INFO        Epoch  10 | bal_acc=0.5928 acc=0.590 f1=0.549
+2026-07-15 00:31:34,918  INFO        Epoch  15 | bal_acc=0.5709 acc=0.570 f1=0.563
+2026-07-15 00:31:34,918  INFO      Early stopping triggered at epoch 15.
+2026-07-15 00:31:35,293  INFO      Threshold: 0.505 (balanced_acc=0.6481)
+2026-07-15 00:31:35,293  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 00:31:35,317  INFO      Training done in 101.1s | best_bal_acc=0.6481 | threshold=0.505 | temp=1.000
+2026-07-15 00:32:42,302  INFO        Epoch   5 | bal_acc=0.5642 acc=0.563 f1=0.556
+2026-07-15 00:33:48,514  INFO        Epoch  10 | bal_acc=0.5752 acc=0.577 f1=0.604
+2026-07-15 00:34:54,591  INFO        Epoch  15 | bal_acc=0.5532 acc=0.557 f1=0.612
+2026-07-15 00:37:04,936  INFO        Epoch  25 | bal_acc=0.5752 acc=0.577 f1=0.604
+2026-07-15 00:38:10,958  INFO        Epoch  30 | bal_acc=0.5716 acc=0.573 f1=0.605
+2026-07-15 00:39:18,139  INFO        Epoch  35 | bal_acc=0.5840 acc=0.583 f1=0.579
+2026-07-15 00:39:45,388  INFO      Early stopping triggered at epoch 37.
+2026-07-15 00:39:46,085  INFO      Threshold: 0.700 (balanced_acc=0.6240)
+2026-07-15 00:39:46,085  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 00:39:46,150  INFO      Training done in 490.6s | best_bal_acc=0.6193 | threshold=0.700 | temp=1.000
+2026-07-15 00:40:10,481  INFO        Epoch   5 | bal_acc=0.5832 acc=0.577 f1=0.450
+2026-07-15 00:40:34,571  INFO        Epoch  10 | bal_acc=0.5676 acc=0.570 f1=0.610
+2026-07-15 00:40:58,599  INFO        Epoch  15 | bal_acc=0.5987 acc=0.603 f1=0.667
+2026-07-15 00:41:22,764  INFO        Epoch  20 | bal_acc=0.6043 acc=0.607 f1=0.645
+2026-07-15 00:41:32,330  INFO      Early stopping triggered at epoch 22.
+2026-07-15 00:41:32,587  INFO      Threshold: 0.525 (balanced_acc=0.6486)
+2026-07-15 00:41:32,587  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 00:41:32,591  INFO      Training done in 106.2s | best_bal_acc=0.6415 | threshold=0.525 | temp=1.000
+2026-07-15 00:41:59,389  INFO        Epoch  10 | bal_acc=0.5746 acc=0.573 f1=0.559
+2026-07-15 00:42:25,682  INFO        Epoch  20 | bal_acc=0.5853 acc=0.587 f1=0.612
+2026-07-15 00:42:38,679  INFO        Epoch  25 | bal_acc=0.5801 acc=0.580 f1=0.586
+2026-07-15 00:42:51,830  INFO        Epoch  30 | bal_acc=0.5921 acc=0.590 f1=0.562
+2026-07-15 00:43:02,347  INFO      Early stopping triggered at epoch 34.
+2026-07-15 00:43:02,508  INFO      Threshold: 0.658 (balanced_acc=0.6482)
+2026-07-15 00:43:02,508  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 00:43:02,524  INFO      Training done in 89.7s | best_bal_acc=0.6158 | threshold=0.658 | temp=1.000
+2026-07-15 00:43:44,612  INFO        Epoch  10 | bal_acc=0.5343 acc=0.540 f1=0.625
+2026-07-15 00:44:05,466  INFO        Epoch  15 | bal_acc=0.5671 acc=0.570 f1=0.617
+2026-07-15 00:44:05,466  INFO      Early stopping triggered at epoch 15.
+2026-07-15 00:44:05,689  INFO      Threshold: 0.515 (balanced_acc=0.6163)
+2026-07-15 00:44:05,689  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 00:44:05,705  INFO      Training done in 63.0s | best_bal_acc=0.6159 | threshold=0.515 | temp=1.000
+2026-07-15 00:44:31,120  INFO        Epoch   5 | bal_acc=0.5770 acc=0.580 f1=0.627
+2026-07-15 00:45:19,345  INFO        Epoch  15 | bal_acc=0.6248 acc=0.623 f1=0.609
+2026-07-15 00:45:43,040  INFO        Epoch  20 | bal_acc=0.6134 acc=0.610 f1=0.562
+2026-07-15 00:46:01,715  INFO      Early stopping triggered at epoch 24.
+2026-07-15 00:46:01,985  INFO      Threshold: 0.434 (balanced_acc=0.6667)
+2026-07-15 00:46:01,987  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 00:46:02,005  INFO      Training done in 116.1s | best_bal_acc=0.6476 | threshold=0.434 | temp=1.000
+2026-07-15 00:47:30,747  INFO        Epoch   5 | bal_acc=0.5554 acc=0.560 f1=0.629
+2026-07-15 00:48:59,367  INFO        Epoch  10 | bal_acc=0.5645 acc=0.563 f1=0.550
+2026-07-15 00:50:09,434  INFO      Early stopping triggered at epoch 14.
+2026-07-15 00:50:10,418  INFO      Threshold: 0.424 (balanced_acc=0.6428)
+2026-07-15 00:50:10,418  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 00:50:10,508  INFO      Training done in 248.1s | best_bal_acc=0.6253 | threshold=0.424 | temp=1.000
+2026-07-15 00:50:10,600  INFO      Saved optuna_efficientnet_trials.csv (10 trials)
+2026-07-15 00:50:10,966  INFO      Saved optuna_efficientnet_top10.json and 10 checkpoints to optuna_efficientnet_top10_models
+2026-07-15 00:50:13,721  INFO      Saved optuna_efficientnet_optimization_history.(png/pdf/svg)
+2026-07-15 00:50:19,405  INFO      Saved optuna_efficientnet_param_importance.(png/pdf/svg)
+2026-07-15 00:50:19,420  INFO      ============================================================
+2026-07-15 00:50:19,420  INFO      OPTUNA TUNING COMPLETE
+2026-07-15 00:50:19,427  INFO        Best trial : #0  val_bal_acc=0.6498
+2026-07-15 00:50:19,431  INFO        Best params: {'hidden_dim': 256, 'num_layers': 4, 'dropout': 0.4, 'lr': 0.00039687933304443713, 'weight_decay': 2.0513382630874486e-05, 'epochs': 45}
+2026-07-15 00:50:19,431  INFO      ======================================================2026-07-15 07:39:02,437  INFO      Loaded features (2000, 16, 1280), labels (2000,)
+2026-07-15 07:39:02,773  INFO      Dataset: 1400 samples | real=697 fake=703 | augment=True
+2026-07-15 07:39:02,861  INFO      Dataset: 300 samples | real=146 fake=154 | augment=False
+2026-07-15 07:39:02,918  INFO      Dataset: 300 samples | real=157 fake=143 | augment=False
+2026-07-15 07:39:02,950  INFO      Optuna tuning running on CPU. Train=1400 Val=300
+2026-07-15 07:39:04,057  INFO      Starting Optuna search: 300 trials requested.
+2026-07-15 07:45:12,891  INFO        Epoch  15 | bal_acc=0.5730 acc=0.573 f1=0.584
+2026-07-15 07:47:12,095  INFO        Epoch  20 | bal_acc=0.5604 acc=0.560 f1=0.560
+2026-07-15 07:47:39,435  INFO      Early stopping triggered at epoch 21.
+2026-07-15 07:47:41,071  INFO      Threshold: 0.475 (balanced_acc=0.6305)
+2026-07-15 07:47:41,071  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 07:47:41,170  INFO      Training done in 513.9s | best_bal_acc=0.6278 | threshold=0.475 | temp=1.000
+2026-07-15 07:48:07,819  INFO        Epoch   5 | bal_acc=0.5423 acc=0.547 f1=0.616
+2026-07-15 07:48:31,978  INFO        Epoch  10 | bal_acc=0.5828 acc=0.583 f1=0.598
+2026-07-15 07:48:55,431  INFO        Epoch  15 | bal_acc=0.5721 acc=0.573 f1=0.597
+2026-07-15 07:49:14,631  INFO      Early stopping triggered at epoch 19.
+2026-07-15 07:49:14,880  INFO      Threshold: 0.536 (balanced_acc=0.6174)
+2026-07-15 07:49:14,880  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 07:49:14,902  INFO      Training done in 93.3s | best_bal_acc=0.6100 | threshold=0.536 | temp=1.000
+2026-07-15 07:50:00,549  INFO        Epoch   5 | bal_acc=0.6010 acc=0.600 f1=0.592
+2026-07-15 07:51:28,949  INFO        Epoch  15 | bal_acc=0.5894 acc=0.590 f1=0.605
+2026-07-15 07:52:13,576  INFO        Epoch  20 | bal_acc=0.5934 acc=0.593 f1=0.599
+2026-07-15 07:52:22,361  INFO      Early stopping triggered at epoch 21.
+2026-07-15 07:52:22,797  INFO      Threshold: 0.495 (balanced_acc=0.6249)
+2026-07-15 07:52:22,797  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 07:52:22,829  INFO      Training done in 187.7s | best_bal_acc=0.6217 | threshold=0.495 | temp=1.000
+2026-07-15 07:52:57,443  INFO        Epoch   5 | bal_acc=0.5203 acc=0.530 f1=0.659
+2026-07-15 07:53:33,356  INFO        Epoch  10 | bal_acc=0.5653 acc=0.570 f1=0.639
+2026-07-15 07:54:08,915  INFO        Epoch  15 | bal_acc=0.5558 acc=0.560 f1=0.625
+2026-07-15 07:54:45,132  INFO        Epoch  20 | bal_acc=0.6173 acc=0.613 f1=0.554
+2026-07-15 07:55:19,766  INFO        Epoch  25 | bal_acc=0.5759 acc=0.577 f1=0.594
+2026-07-15 07:55:48,050  INFO      Early stopping triggered at epoch 29.
+2026-07-15 07:55:48,362  INFO      Threshold: 0.495 (balanced_acc=0.6374)
+2026-07-15 07:55:48,362  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 07:55:48,384  INFO      Training done in 205.3s | best_bal_acc=0.6343 | threshold=0.495 | temp=1.000
+2026-07-15 07:56:13,964  INFO        Epoch   5 | bal_acc=0.5637 acc=0.567 f1=0.615
+2026-07-15 07:56:38,499  INFO        Epoch  10 | bal_acc=0.5912 acc=0.590 f1=0.577
+2026-07-15 07:57:02,449  INFO        Epoch  15 | bal_acc=0.5903 acc=0.590 f1=0.591
+2026-07-15 07:57:12,006  INFO      Early stopping triggered at epoch 17.
+2026-07-15 07:57:12,275  INFO      Threshold: 0.495 (balanced_acc=0.5925)
+2026-07-15 07:57:12,276  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 07:57:12,293  INFO      Training done in 83.7s | best_bal_acc=0.5961 | threshold=0.495 | temp=1.000
+2026-07-15 07:58:12,968  INFO        Epoch   5 | bal_acc=0.5621 acc=0.567 f1=0.635
+2026-07-15 07:59:11,057  INFO        Epoch  10 | bal_acc=0.5827 acc=0.580 f1=0.540
+2026-07-15 08:00:14,919  INFO        Epoch  15 | bal_acc=0.5576 acc=0.563 f1=0.645
+2026-07-15 08:01:17,128  INFO        Epoch  20 | bal_acc=0.5887 acc=0.590 f1=0.614
+2026-07-15 08:02:20,597  INFO        Epoch  25 | bal_acc=0.6057 acc=0.607 f1=0.627
+2026-07-15 08:03:21,603  INFO        Epoch  30 | bal_acc=0.6035 acc=0.603 f1=0.607
+2026-07-15 08:03:46,440  INFO      Early stopping triggered at epoch 32.
+2026-07-15 08:03:47,094  INFO      Threshold: 0.658 (balanced_acc=0.6507)
+2026-07-15 08:03:47,094  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 08:03:47,144  INFO      Training done in 394.6s | best_bal_acc=0.6358 | threshold=0.658 | temp=1.000
+2026-07-15 08:04:35,567  INFO        Epoch   5 | bal_acc=0.4879 acc=0.500 f1=0.659
+2026-07-15 08:05:24,041  INFO        Epoch  10 | bal_acc=0.5700 acc=0.573 f1=0.626
+2026-07-15 08:06:11,315  INFO        Epoch  15 | bal_acc=0.6254 acc=0.620 f1=0.533
+2026-07-15 08:06:38,874  INFO      Early stopping triggered at epoch 18.
+2026-07-15 08:06:39,316  INFO      Threshold: 0.495 (balanced_acc=0.6644)
+2026-07-15 08:06:39,316  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 08:06:39,354  INFO      Training done in 172.0s | best_bal_acc=0.6679 | threshold=0.495 | temp=1.000
+2026-07-15 08:07:07,987  INFO        Epoch   5 | bal_acc=0.4971 acc=0.507 f1=0.641
+2026-07-15 08:08:00,985  INFO        Epoch  15 | bal_acc=0.6092 acc=0.603 f1=0.502
+2026-07-15 08:08:29,632  INFO        Epoch  20 | bal_acc=0.5414 acc=0.547 f1=0.626
+2026-07-15 08:08:51,796  INFO      Early stopping triggered at epoch 24.
+2026-07-15 08:08:52,053  INFO      Threshold: 0.536 (balanced_acc=0.6833)
+2026-07-15 08:08:52,053  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 08:08:52,070  INFO      Training done in 132.5s | best_bal_acc=0.6523 | threshold=0.536 | temp=1.000
+2026-07-15 08:09:14,914  INFO        Epoch   5 | bal_acc=0.5691 acc=0.560 f1=0.347
+2026-07-15 08:09:36,826  INFO        Epoch  10 | bal_acc=0.6143 acc=0.613 f1=0.605
+2026-07-15 08:09:59,914  INFO        Epoch  15 | bal_acc=0.6136 acc=0.613 f1=0.616
+2026-07-15 08:10:16,993  INFO      Early stopping triggered at epoch 19.
+2026-07-15 08:10:17,231  INFO      Threshold: 0.495 (balanced_acc=0.6402)
+2026-07-15 08:10:17,232  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 08:10:17,247  INFO      Training done in 85.0s | best_bal_acc=0.6406 | threshold=0.495 | temp=1.000
+2026-07-15 08:11:11,480  INFO        Epoch  10 | bal_acc=0.5553 acc=0.563 f1=0.668
+2026-07-15 08:11:38,030  INFO        Epoch  15 | bal_acc=0.6125 acc=0.610 f1=0.578
+2026-07-15 08:11:54,918  INFO      Early stopping triggered at epoch 18.
+2026-07-15 08:11:55,203  INFO      Threshold: 0.556 (balanced_acc=0.6502)
+2026-07-15 08:11:55,203  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 08:11:55,221  INFO      Training done in 97.8s | best_bal_acc=0.6458 | threshold=0.556 | temp=1.000
+2026-07-15 08:13:48,045  INFO        Epoch  10 | bal_acc=0.5669 acc=0.557 f1=0.296
+2026-07-15 08:14:48,581  INFO        Epoch  15 | bal_acc=0.5977 acc=0.597 f1=0.587
+2026-07-15 08:15:49,371  INFO        Epoch  20 | bal_acc=0.5787 acc=0.570 f1=0.377
+2026-07-15 08:16:46,340  INFO        Epoch  25 | bal_acc=0.5748 acc=0.573 f1=0.556
+2026-07-15 08:17:43,484  INFO        Epoch  30 | bal_acc=0.5869 acc=0.587 f1=0.589
+2026-07-15 08:17:54,803  INFO      Early stopping triggered at epoch 31.
+2026-07-15 08:17:55,375  INFO      Threshold: 0.363 (balanced_acc=0.6538)
+2026-07-15 08:17:55,376  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 08:17:55,416  INFO      Training done in 359.9s | best_bal_acc=0.6451 | threshold=0.363 | temp=1.000
+2026-07-15 08:18:37,417  INFO        Epoch   5 | bal_acc=0.5867 acc=0.583 f1=0.532
+2026-07-15 08:20:05,437  INFO        Epoch  15 | bal_acc=0.6111 acc=0.613 f1=0.648
+2026-07-15 08:20:51,507  INFO        Epoch  20 | bal_acc=0.5948 acc=0.593 f1=0.576
+2026-07-15 08:20:51,508  INFO      Early stopping triggered at epoch 20.
+2026-07-15 08:20:51,954  INFO      Threshold: 0.505 (balanced_acc=0.6604)
+2026-07-15 08:20:51,956  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 08:20:51,978  INFO      Training done in 176.3s | best_bal_acc=0.6536 | threshold=0.505 | temp=1.000
+2026-07-15 08:21:20,235  INFO        Epoch   5 | bal_acc=0.5870 acc=0.583 f1=0.525
+2026-07-15 08:21:47,474  INFO        Epoch  10 | bal_acc=0.6079 acc=0.610 f1=0.644
+2026-07-15 08:22:15,648  INFO        Epoch  15 | bal_acc=0.5682 acc=0.573 f1=0.646
+2026-07-15 08:22:26,836  INFO      Early stopping triggered at epoch 17.
+2026-07-15 08:22:27,164  INFO      Threshold: 0.444 (balanced_acc=0.6331)
+2026-07-15 08:22:27,164  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 08:22:27,192  INFO      Training done in 95.0s | best_bal_acc=0.6320 | threshold=0.444 | temp=1.000
+2026-07-15 08:23:13,163  INFO        Epoch   5 | bal_acc=0.5565 acc=0.547 f1=0.299
+2026-07-15 08:24:01,487  INFO        Epoch  10 | bal_acc=0.5421 acc=0.550 f1=0.656
+2026-07-15 08:25:31,877  INFO        Epoch  20 | bal_acc=0.6039 acc=0.597 f1=0.457
+2026-07-15 08:26:18,227  INFO        Epoch  25 | bal_acc=0.6047 acc=0.603 f1=0.588
+2026-07-15 08:26:28,095  INFO      Early stopping triggered at epoch 26.
+2026-07-15 08:26:28,635  INFO      Threshold: 0.607 (balanced_acc=0.6418)
+2026-07-15 08:26:28,635  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 08:26:28,669  INFO      Training done in 241.2s | best_bal_acc=0.6202 | threshold=0.607 | temp=1.000
+2026-07-15 08:27:17,328  INFO        Epoch   5 | bal_acc=0.5468 acc=0.553 f1=0.646
+2026-07-15 08:28:08,505  INFO        Epoch  10 | bal_acc=0.5948 acc=0.593 f1=0.576
+2026-07-15 08:28:52,515  INFO        Epoch  15 | bal_acc=0.5952 acc=0.597 f1=0.623
+2026-07-15 08:29:38,988  INFO        Epoch  20 | bal_acc=0.5758 acc=0.580 f1=0.642
+2026-07-15 08:30:15,846  INFO      Early stopping triggered at epoch 24.
+2026-07-15 08:30:16,245  INFO      Threshold: 0.678 (balanced_acc=0.6444)
+2026-07-15 08:30:16,245  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 08:30:16,274  INFO      Training done in 227.3s | best_bal_acc=0.6255 | threshold=0.678 | temp=1.000
+2026-07-15 08:30:47,928  INFO        Epoch  10 | bal_acc=0.6067 acc=0.603 f1=0.554
+2026-07-15 08:31:03,579  INFO        Epoch  15 | bal_acc=0.5053 acc=0.513 f1=0.629
+2026-07-15 08:31:06,637  INFO      Early stopping triggered at epoch 16.
+2026-07-15 08:31:06,791  INFO      Threshold: 0.586 (balanced_acc=0.6602)
+2026-07-15 08:31:06,791  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 08:31:06,815  INFO      Training done in 50.3s | best_bal_acc=0.6480 | threshold=0.586 | temp=1.000
+2026-07-15 08:32:26,427  INFO        Epoch   5 | bal_acc=0.5349 acc=0.543 f1=0.657
+2026-07-15 08:33:54,224  INFO        Epoch  10 | bal_acc=0.6134 acc=0.613 f1=0.618
+2026-07-15 08:35:31,285  INFO        Epoch  15 | bal_acc=0.5776 acc=0.583 f1=0.661
+2026-07-15 08:36:05,064  INFO      Early stopping triggered at epoch 17.
+2026-07-15 08:36:05,765  INFO      Threshold: 0.586 (balanced_acc=0.6658)
+2026-07-15 08:36:05,765  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 08:36:05,823  INFO      Training done in 298.7s | best_bal_acc=0.6579 | threshold=0.586 | temp=1.000
+2026-07-15 08:37:52,198  INFO        Epoch   5 | bal_acc=0.5121 acc=0.523 f1=0.668
+2026-07-15 08:39:32,284  INFO        Epoch  10 | bal_acc=0.5958 acc=0.590 f1=0.485
+2026-07-15 08:40:54,767  INFO      Early stopping triggered at epoch 14.
+2026-07-15 08:40:55,805  INFO      Threshold: 0.607 (balanced_acc=0.6337)
+2026-07-15 08:40:55,805  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 08:40:55,878  INFO      Training done in 289.6s | best_bal_acc=0.6083 | threshold=0.607 | temp=1.000
+2026-07-15 08:42:25,346  INFO        Epoch   5 | bal_acc=0.5715 acc=0.577 f1=0.650
+2026-07-15 08:43:57,834  INFO        Epoch  10 | bal_acc=0.5747 acc=0.577 f1=0.612
+2026-07-15 08:45:35,945  INFO        Epoch  15 | bal_acc=0.5683 acc=0.563 f1=0.474
+2026-07-15 08:46:19,817  INFO      Early stopping triggered at epoch 17.
+2026-07-15 08:46:20,949  INFO      Threshold: 0.566 (balanced_acc=0.6460)
+2026-07-15 08:46:20,949  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 08:46:21,023  INFO      Training done in 324.7s | best_bal_acc=0.6287 | threshold=0.566 | temp=1.000
+2026-07-15 08:47:35,419  INFO        Epoch   5 | bal_acc=0.5379 acc=0.527 f1=0.202
+2026-07-15 08:48:49,993  INFO        Epoch  10 | bal_acc=0.6170 acc=0.613 f1=0.561
+2026-07-15 08:50:14,481  INFO        Epoch  15 | bal_acc=0.5937 acc=0.590 f1=0.532
+2026-07-15 08:50:37,349  INFO      Early stopping triggered at epoch 16.
+2026-07-15 08:50:38,209  INFO      Threshold: 0.424 (balanced_acc=0.6419)
+2026-07-15 08:50:38,210  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 08:50:38,259  INFO      Training done in 256.9s | best_bal_acc=0.6224 | threshold=0.424 | temp=1.000
+2026-07-15 08:51:37,496  INFO        Epoch   5 | bal_acc=0.6041 acc=0.597 f1=0.452
+2026-07-15 08:52:33,833  INFO        Epoch  10 | bal_acc=0.5967 acc=0.603 f1=0.686
+2026-07-15 08:53:32,108  INFO        Epoch  15 | bal_acc=0.5894 acc=0.583 f1=0.473
+2026-07-15 08:53:53,916  INFO      Early stopping triggered at epoch 17.
+2026-07-15 08:53:54,470  INFO      Threshold: 0.495 (balanced_acc=0.6505)
+2026-07-15 08:53:54,470  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 08:53:54,504  INFO      Training done in 195.9s | best_bal_acc=0.6505 | threshold=0.495 | temp=1.000
+2026-07-15 08:54:53,758  INFO        Epoch   5 | bal_acc=0.5000 acc=0.513 f1=0.678
+2026-07-15 08:56:51,224  INFO        Epoch  15 | bal_acc=0.5910 acc=0.597 f1=0.672
+2026-07-15 08:57:48,639  INFO        Epoch  20 | bal_acc=0.6208 acc=0.620 f1=0.615
+2026-07-15 08:58:34,552  INFO      Early stopping triggered at epoch 24.
+2026-07-15 08:58:35,141  INFO      Threshold: 0.515 (balanced_acc=0.6472)
+2026-07-15 08:58:35,141  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 08:58:35,178  INFO      Training done in 280.4s | best_bal_acc=0.6401 | threshold=0.515 | temp=1.000
+2026-07-15 08:59:33,646  INFO        Epoch   5 | bal_acc=0.5653 acc=0.570 f1=0.639
+2026-07-15 09:00:37,327  INFO        Epoch  10 | bal_acc=0.6005 acc=0.593 f1=0.455
+2026-07-15 09:01:37,678  INFO        Epoch  15 | bal_acc=0.6309 acc=0.630 f1=0.624
+2026-07-15 09:02:38,064  INFO        Epoch  20 | bal_acc=0.5868 acc=0.590 f1=0.639
+2026-07-15 09:02:50,100  INFO      Early stopping triggered at epoch 21.
+2026-07-15 09:02:50,759  INFO      Threshold: 0.475 (balanced_acc=0.6507)
+2026-07-15 09:02:50,759  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 09:02:50,799  INFO      Training done in 255.3s | best_bal_acc=0.6444 | threshold=0.475 | temp=1.000
+2026-07-15 09:03:14,066  INFO        Epoch   5 | bal_acc=0.5589 acc=0.557 f1=0.523
+2026-07-15 09:03:36,821  INFO        Epoch  10 | bal_acc=0.6192 acc=0.617 f1=0.585
+2026-07-15 09:03:56,780  INFO        Epoch  15 | bal_acc=0.6093 acc=0.610 f1=0.626
+2026-07-15 09:04:16,243  INFO        Epoch  20 | bal_acc=0.5902 acc=0.593 f1=0.641
+2026-07-15 09:04:20,155  INFO      Early stopping triggered at epoch 21.
+2026-07-15 09:04:20,391  INFO      Threshold: 0.403 (balanced_acc=0.6481)
+2026-07-15 09:04:20,393  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 09:04:20,425  INFO      Training done in 89.4s | best_bal_acc=0.6331 | threshold=0.403 | temp=1.000
+2026-07-15 09:06:28,814  INFO        Epoch  10 | bal_acc=0.5873 acc=0.587 f1=0.584
+2026-07-15 09:07:35,026  INFO        Epoch  15 | bal_acc=0.5936 acc=0.593 f1=0.596
+2026-07-15 09:07:35,026  INFO      Early stopping triggered at epoch 15.
+2026-07-15 09:07:35,816  INFO      Threshold: 0.515 (balanced_acc=0.6208)
+2026-07-15 09:07:35,816  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 09:07:35,864  INFO      Training done in 195.1s | best_bal_acc=0.6105 | threshold=0.515 | temp=1.000
+2026-07-15 09:09:00,277  INFO        Epoch  10 | bal_acc=0.5743 acc=0.577 f1=0.616
+2026-07-15 09:09:41,382  INFO        Epoch  15 | bal_acc=0.6143 acc=0.613 f1=0.605
+2026-07-15 09:10:14,400  INFO      Early stopping triggered at epoch 19.
+2026-07-15 09:10:14,790  INFO      Threshold: 0.485 (balanced_acc=0.6493)
+2026-07-15 09:10:14,790  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 09:10:14,817  INFO      Training done in 158.7s | best_bal_acc=0.6429 | threshold=0.485 | temp=1.000
+2026-07-15 09:10:30,726  INFO        Epoch   5 | bal_acc=0.5922 acc=0.593 f1=0.616
+2026-07-15 09:10:46,392  INFO        Epoch  10 | bal_acc=0.5927 acc=0.593 f1=0.609
+2026-07-15 09:11:01,652  INFO        Epoch  15 | bal_acc=0.6062 acc=0.603 f1=0.564
+2026-07-15 09:11:10,956  INFO      Early stopping triggered at epoch 18.
+2026-07-15 09:11:11,141  INFO      Threshold: 0.536 (balanced_acc=0.6441)
+2026-07-15 09:11:11,141  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 09:11:11,151  INFO      Training done in 56.1s | best_bal_acc=0.6369 | threshold=0.536 | temp=1.000
+2026-07-15 09:11:44,068  INFO        Epoch   5 | bal_acc=0.5793 acc=0.577 f1=0.538
+2026-07-15 09:12:18,997  INFO        Epoch  10 | bal_acc=0.5720 acc=0.573 f1=0.600
+2026-07-15 09:12:54,197  INFO        Epoch  15 | bal_acc=0.5581 acc=0.560 f1=0.595
+2026-07-15 09:13:31,264  INFO        Epoch  20 | bal_acc=0.5826 acc=0.583 f1=0.601
+2026-07-15 09:13:53,585  INFO      Early stopping triggered at epoch 23.
+2026-07-15 09:13:53,992  INFO      Threshold: 0.515 (balanced_acc=0.6448)
+2026-07-15 09:13:53,992  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 09:13:54,019  INFO      Training done in 162.6s | best_bal_acc=0.6446 | threshold=0.515 | temp=1.000
+2026-07-15 09:14:31,562  INFO        Epoch   5 | bal_acc=0.5439 acc=0.550 f1=0.638
+2026-07-15 09:15:07,974  INFO        Epoch  10 | bal_acc=0.6131 acc=0.617 f1=0.667
+2026-07-15 09:15:44,114  INFO        Epoch  15 | bal_acc=0.6014 acc=0.593 f1=0.430
+2026-07-15 09:16:33,462  INFO        Epoch  20 | bal_acc=0.5567 acc=0.563 f1=0.654
+2026-07-15 09:17:08,856  INFO        Epoch  25 | bal_acc=0.5331 acc=0.540 f1=0.639
+2026-07-15 09:17:23,479  INFO      Early stopping triggered at epoch 27.
+2026-07-15 09:17:23,845  INFO      Threshold: 0.350 (balanced_acc=0.6475)
+2026-07-15 09:17:23,845  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 09:17:23,872  INFO      Training done in 209.6s | best_bal_acc=0.6441 | threshold=0.350 | temp=1.000
+2026-07-15 09:20:29,340  INFO        Epoch  15 | bal_acc=0.5764 acc=0.570 f1=0.446
+2026-07-15 09:21:30,249  INFO        Epoch  20 | bal_acc=0.5848 acc=0.587 f1=0.620
+2026-07-15 09:21:30,249  INFO      Early stopping triggered at epoch 20.
+2026-07-15 09:21:30,858  INFO      Threshold: 0.350 (balanced_acc=0.6289)
+2026-07-15 09:21:30,858  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 09:21:30,900  INFO      Training done in 246.6s | best_bal_acc=0.6282 | threshold=0.350 | temp=1.000
+2026-07-15 09:22:15,016  INFO        Epoch   5 | bal_acc=0.5646 acc=0.567 f1=0.604
+2026-07-15 09:23:44,598  INFO        Epoch  15 | bal_acc=0.5933 acc=0.597 f1=0.647
+2026-07-15 09:24:32,653  INFO        Epoch  20 | bal_acc=0.5423 acc=0.550 f1=0.655
+2026-07-15 09:53:18,786  INFO        Epoch  25 | bal_acc=0.6064 acc=0.607 f1=0.617
+2026-07-15 09:54:03,710  INFO        Epoch  30 | bal_acc=0.5692 acc=0.570 f1=0.588
+2026-07-15 09:54:12,423  INFO      Early stopping triggered at epoch 31.
+2026-07-15 09:54:12,860  INFO      Threshold: 0.546 (balanced_acc=0.6258)
+2026-07-15 09:54:12,860  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 09:54:12,889  INFO      Training done in 1961.7s | best_bal_acc=0.6222 | threshold=0.546 | temp=1.000
+2026-07-15 09:56:11,972  INFO        Epoch  10 | bal_acc=0.5934 acc=0.593 f1=0.599
+2026-07-15 09:57:07,486  INFO        Epoch  15 | bal_acc=0.5792 acc=0.580 f1=0.599
+2026-07-15 09:57:38,478  INFO      Early stopping triggered at epoch 18.
+2026-07-15 09:57:38,999  INFO      Threshold: 0.495 (balanced_acc=0.6354)
+2026-07-15 09:57:38,999  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 09:57:39,053  INFO      Training done in 205.9s | best_bal_acc=0.6321 | threshold=0.495 | temp=1.000
+2026-07-15 09:59:43,844  INFO        Epoch  10 | bal_acc=0.5823 acc=0.587 f1=0.650
+2026-07-15 10:00:45,105  INFO        Epoch  15 | bal_acc=0.5541 acc=0.553 f1=0.547
+2026-07-15 10:00:45,105  INFO      Early stopping triggered at epoch 15.
+2026-07-15 10:00:45,684  INFO      Threshold: 0.566 (balanced_acc=0.6231)
+2026-07-15 10:00:45,686  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 10:00:45,725  INFO      Training done in 186.4s | best_bal_acc=0.6159 | threshold=0.566 | temp=1.000
+2026-07-15 10:01:38,689  INFO        Epoch   5 | bal_acc=0.5498 acc=0.540 f1=0.289
+2026-07-15 10:02:33,877  INFO        Epoch  10 | bal_acc=0.6138 acc=0.617 f1=0.659
+2026-07-15 10:03:28,159  INFO        Epoch  15 | bal_acc=0.5454 acc=0.553 f1=0.660
+2026-07-15 10:04:12,438  INFO      Early stopping triggered at epoch 19.
+2026-07-15 10:04:12,933  INFO      Threshold: 0.495 (balanced_acc=0.6558)
+2026-07-15 10:04:12,935  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 10:04:12,963  INFO      Training done in 206.9s | best_bal_acc=0.6493 | threshold=0.495 | temp=1.000
+2026-07-15 10:07:08,088  INFO        Epoch  10 | bal_acc=0.5941 acc=0.590 f1=0.525
+2026-07-15 10:08:33,096  INFO        Epoch  15 | bal_acc=0.5756 acc=0.580 f1=0.644
+2026-07-15 10:09:58,081  INFO        Epoch  20 | bal_acc=0.6132 acc=0.613 f1=0.621
+2026-07-15 10:10:31,624  INFO      Early stopping triggered at epoch 22.
+2026-07-15 10:10:32,466  INFO      Threshold: 0.597 (balanced_acc=0.6758)
+2026-07-15 10:10:32,466  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 10:10:32,561  INFO      Training done in 379.2s | best_bal_acc=0.6558 | threshold=0.597 | temp=1.000
+2026-07-15 10:11:47,617  INFO        Epoch   5 | bal_acc=0.4968 acc=0.510 f1=0.675
+2026-07-15 10:13:14,323  INFO        Epoch  10 | bal_acc=0.6161 acc=0.617 f1=0.630
+2026-07-15 10:15:01,639  INFO        Epoch  15 | bal_acc=0.6097 acc=0.613 f1=0.665
+2026-07-15 10:18:35,225  INFO        Epoch  25 | bal_acc=0.5787 acc=0.583 f1=0.650
+2026-07-15 10:20:21,058  INFO        Epoch  30 | bal_acc=0.5761 acc=0.577 f1=0.592
+2026-07-15 10:20:21,058  INFO      Early stopping triggered at epoch 30.
+2026-07-15 10:20:22,202  INFO      Threshold: 0.607 (balanced_acc=0.6467)
+2026-07-15 10:20:22,202  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 10:20:22,283  INFO      Training done in 589.4s | best_bal_acc=0.6429 | threshold=0.607 | temp=1.000
+2026-07-15 10:22:25,817  INFO        Epoch   5 | bal_acc=0.5000 acc=0.513 f1=0.678
+2026-07-15 10:24:27,821  INFO        Epoch  10 | bal_acc=0.5000 acc=0.513 f1=0.678
+2026-07-15 10:24:52,339  INFO      Early stopping triggered at epoch 11.
+2026-07-15 10:24:53,659  INFO      Threshold: 0.350 (balanced_acc=0.5000)
+2026-07-15 10:24:53,659  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 10:24:53,784  INFO      Training done in 270.9s | best_bal_acc=0.5000 | threshold=0.350 | temp=1.000
+2026-07-15 10:26:40,884  INFO        Epoch   5 | bal_acc=0.5742 acc=0.580 f1=0.659
+2026-07-15 10:28:24,229  INFO        Epoch  10 | bal_acc=0.5984 acc=0.597 f1=0.575
+2026-07-15 10:30:08,381  INFO        Epoch  15 | bal_acc=0.5806 acc=0.583 f1=0.627
+2026-07-15 10:30:50,186  INFO      Early stopping triggered at epoch 17.
+2026-07-15 10:30:51,319  INFO      Threshold: 0.525 (balanced_acc=0.6352)
+2026-07-15 10:30:51,319  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 10:30:51,407  INFO      Training done in 356.9s | best_bal_acc=0.6213 | threshold=0.525 | temp=1.000
+2026-07-15 10:37:56,525  INFO        Epoch  15 | bal_acc=0.5723 acc=0.570 f1=0.538
+2026-07-15 10:39:15,532  INFO        Epoch  20 | bal_acc=0.5617 acc=0.563 f1=0.594
+2026-07-15 10:39:15,532  INFO      Early stopping triggered at epoch 20.
+2026-07-15 10:39:16,336  INFO      Threshold: 0.485 (balanced_acc=0.6103)
+2026-07-15 10:39:16,336  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 10:39:16,406  INFO      Training done in 504.1s | best_bal_acc=0.6103 | threshold=0.485 | temp=1.000
+2026-07-15 10:41:04,997  INFO        Epoch  10 | bal_acc=0.5090 acc=0.520 f1=0.664
+2026-07-15 10:41:56,808  INFO        Epoch  15 | bal_acc=0.5934 acc=0.597 f1=0.645
+2026-07-15 10:42:49,813  INFO        Epoch  20 | bal_acc=0.5695 acc=0.573 f1=0.632
+2026-07-15 10:43:01,285  INFO      Early stopping triggered at epoch 21.
+2026-07-15 10:43:01,845  INFO      Threshold: 0.424 (balanced_acc=0.6595)
+2026-07-15 10:43:01,845  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 10:43:01,891  INFO      Training done in 225.2s | best_bal_acc=0.6406 | threshold=0.424 | temp=1.000
+2026-07-15 10:44:04,932  INFO        Epoch   5 | bal_acc=0.5372 acc=0.530 f1=0.368
+2026-07-15 10:45:07,698  INFO        Epoch  10 | bal_acc=0.5967 acc=0.590 f1=0.463
+2026-07-15 10:47:16,393  INFO        Epoch  20 | bal_acc=0.5761 acc=0.573 f1=0.533
+2026-07-15 10:48:21,986  INFO        Epoch  25 | bal_acc=0.5851 acc=0.587 f1=0.615
+2026-07-15 10:49:11,680  INFO      Early stopping triggered at epoch 29.
+2026-07-15 10:49:12,417  INFO      Threshold: 0.485 (balanced_acc=0.6199)
+2026-07-15 10:49:12,419  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 10:49:12,474  INFO      Training done in 370.3s | best_bal_acc=0.6199 | threshold=0.485 | temp=1.000
+2026-07-15 10:49:47,997  INFO        Epoch   5 | bal_acc=0.5892 acc=0.587 f1=0.551
+2026-07-15 10:50:24,596  INFO        Epoch  10 | bal_acc=0.6044 acc=0.607 f1=0.642
+2026-07-15 10:51:00,918  INFO        Epoch  15 | bal_acc=0.5666 acc=0.570 f1=0.624
+2026-07-15 10:51:22,179  INFO      Early stopping triggered at epoch 18.
+2026-07-15 10:51:22,575  INFO      Threshold: 0.505 (balanced_acc=0.6354)
+2026-07-15 10:51:22,575  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 10:51:22,607  INFO      Training done in 129.9s | best_bal_acc=0.6285 | threshold=0.505 | temp=1.000
+2026-07-15 10:52:55,052  INFO        Epoch  10 | bal_acc=0.5933 acc=0.587 f1=0.461
+2026-07-15 10:53:44,211  INFO        Epoch  15 | bal_acc=0.6047 acc=0.603 f1=0.588
+2026-07-15 10:54:30,234  INFO        Epoch  20 | bal_acc=0.5824 acc=0.583 f1=0.603
+2026-07-15 10:54:39,127  INFO      Early stopping triggered at epoch 21.
+2026-07-15 10:54:39,518  INFO      Threshold: 0.475 (balanced_acc=0.6498)
+2026-07-15 10:54:39,518  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 10:54:39,551  INFO      Training done in 196.7s | best_bal_acc=0.6368 | threshold=0.475 | temp=1.000
+2026-07-15 10:57:19,671  INFO        Epoch  15 | bal_acc=0.6267 acc=0.623 f1=0.577
+2026-07-15 10:58:11,284  INFO        Epoch  20 | bal_acc=0.5725 acc=0.573 f1=0.592
+2026-07-15 10:58:43,023  INFO      Early stopping triggered at epoch 23.
+2026-07-15 10:58:43,496  INFO      Threshold: 0.403 (balanced_acc=0.6453)
+2026-07-15 10:58:43,496  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 10:58:43,532  INFO      Training done in 243.7s | best_bal_acc=0.6332 | threshold=0.403 | temp=1.000
+2026-07-15 10:59:03,237  INFO        Epoch  10 | bal_acc=0.5986 acc=0.593 f1=0.504
+2026-07-15 10:59:13,046  INFO        Epoch  15 | bal_acc=0.5554 acc=0.560 f1=0.629
+2026-07-15 10:59:22,732  INFO        Epoch  20 | bal_acc=0.6174 acc=0.617 f1=0.613
+2026-07-15 10:59:24,742  INFO      Early stopping triggered at epoch 21.
+2026-07-15 10:59:24,859  INFO      Threshold: 0.444 (balanced_acc=0.6540)
+2026-07-15 10:59:24,859  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 10:59:24,875  INFO      Training done in 41.2s | best_bal_acc=0.6389 | threshold=0.444 | temp=1.000
+2026-07-15 11:00:22,359  INFO        Epoch   5 | bal_acc=0.5850 acc=0.577 f1=0.398
+2026-07-15 11:01:17,788  INFO        Epoch  10 | bal_acc=0.5892 acc=0.587 f1=0.551
+2026-07-15 11:02:27,950  INFO        Epoch  15 | bal_acc=0.5479 acc=0.553 f1=0.634
+2026-07-15 11:03:41,604  INFO        Epoch  20 | bal_acc=0.6141 acc=0.613 f1=0.608
+2026-07-15 11:04:22,885  INFO      Early stopping triggered at epoch 23.
+2026-07-15 11:04:23,444  INFO      Threshold: 0.350 (balanced_acc=0.6441)
+2026-07-15 11:04:23,444  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 11:04:23,504  INFO      Training done in 298.4s | best_bal_acc=0.6325 | threshold=0.350 | temp=1.000
+2026-07-15 11:06:46,386  INFO        Epoch  10 | bal_acc=0.5938 acc=0.587 f1=0.446
+2026-07-15 11:07:54,849  INFO        Epoch  15 | bal_acc=0.5802 acc=0.577 f1=0.521
+2026-07-15 11:09:05,362  INFO        Epoch  20 | bal_acc=0.5606 acc=0.560 f1=0.557
+2026-07-15 11:10:14,334  INFO        Epoch  25 | bal_acc=0.5632 acc=0.567 f1=0.622
+2026-07-15 11:11:06,440  INFO        Epoch  30 | bal_acc=0.5910 acc=0.590 f1=0.580
+2026-07-15 11:11:17,288  INFO      Early stopping triggered at epoch 31.
+2026-07-15 11:11:17,804  INFO      Threshold: 0.700 (balanced_acc=0.6346)
+2026-07-15 11:11:17,805  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 11:11:17,847  INFO      Training done in 414.1s | best_bal_acc=0.6130 | threshold=0.700 | temp=1.000
+2026-07-15 11:11:47,645  INFO        Epoch   5 | bal_acc=0.5770 acc=0.580 f1=0.627
+2026-07-15 11:12:18,203  INFO        Epoch  10 | bal_acc=0.5955 acc=0.593 f1=0.564
+2026-07-15 11:13:16,434  INFO        Epoch  20 | bal_acc=0.6082 acc=0.610 f1=0.640
+2026-07-15 11:13:45,337  INFO        Epoch  25 | bal_acc=0.6006 acc=0.600 f1=0.597
+2026-07-15 11:13:45,337  INFO      Early stopping triggered at epoch 25.
+2026-07-15 11:13:45,673  INFO      Threshold: 0.373 (balanced_acc=0.6286)
+2026-07-15 11:13:45,673  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 11:13:45,697  INFO      Training done in 147.6s | best_bal_acc=0.6199 | threshold=0.373 | temp=1.000
+2026-07-15 11:15:13,600  INFO        Epoch  10 | bal_acc=0.5981 acc=0.597 f1=0.581
+2026-07-15 11:16:00,303  INFO        Epoch  15 | bal_acc=0.5986 acc=0.600 f1=0.625
+2026-07-15 11:16:33,142  INFO      Early stopping triggered at epoch 19.
+2026-07-15 11:16:33,537  INFO      Threshold: 0.434 (balanced_acc=0.6312)
+2026-07-15 11:16:33,537  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 11:16:33,569  INFO      Training done in 167.6s | best_bal_acc=0.6290 | threshold=0.434 | temp=1.000
+2026-07-15 11:17:48,581  INFO        Epoch   5 | bal_acc=0.5000 acc=0.487 f1=0.000
+2026-07-15 11:19:08,181  INFO        Epoch  10 | bal_acc=0.4628 acc=0.457 f1=0.306
+2026-07-15 11:21:46,137  INFO        Epoch  20 | bal_acc=0.5992 acc=0.600 f1=0.618
+2026-07-15 11:23:06,174  INFO        Epoch  25 | bal_acc=0.6312 acc=0.630 f1=0.619
+2026-07-15 15:38:17,765  INFO      Loaded features (2000, 16, 1280), labels (2000,)
+2026-07-15 15:38:18,405  INFO      Dataset: 1400 samples | real=697 fake=703 | augment=True
+2026-07-15 15:38:18,532  INFO      Dataset: 300 samples | real=146 fake=154 | augment=False
+2026-07-15 15:38:18,629  INFO      Dataset: 300 samples | real=157 fake=143 | augment=False
+2026-07-15 15:38:18,664  INFO      Optuna tuning running on CPU. Train=1400 Val=300
+2026-07-15 15:38:20,135  INFO      Starting Optuna search: 30 trials requested.
+2026-07-15 15:42:04,073  INFO        Epoch  10 | bal_acc=0.5191 acc=0.507 f1=0.098
+2026-07-15 15:43:51,928  INFO        Epoch  15 | bal_acc=0.5979 acc=0.597 f1=0.584
+2026-07-15 15:44:13,228  INFO      Early stopping triggered at epoch 16.
+2026-07-15 15:44:14,359  INFO      Threshold: 0.688 (balanced_acc=0.6594)
+2026-07-15 15:44:14,359  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 15:44:14,454  INFO      Training done in 349.9s | best_bal_acc=0.6077 | threshold=0.688 | temp=1.000
+2026-07-15 15:45:55,089  INFO        Epoch  10 | bal_acc=0.5999 acc=0.600 f1=0.608
+2026-07-15 15:46:45,395  INFO        Epoch  15 | bal_acc=0.5717 acc=0.570 f1=0.547
+2026-07-15 15:46:55,826  INFO      Early stopping triggered at epoch 16.
+2026-07-15 15:46:56,328  INFO      Threshold: 0.688 (balanced_acc=0.6328)
+2026-07-15 15:46:56,328  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 15:46:56,368  INFO      Training done in 161.5s | best_bal_acc=0.6118 | threshold=0.688 | temp=1.000
+2026-07-15 15:49:38,400  INFO        Epoch  10 | bal_acc=0.5945 acc=0.593 f1=0.582
+2026-07-15 15:50:56,833  INFO        Epoch  15 | bal_acc=0.6224 acc=0.620 f1=0.590
+2026-07-15 15:52:17,254  INFO        Epoch  20 | bal_acc=0.5500 acc=0.553 f1=0.608
+2026-07-15 15:52:33,608  INFO      Early stopping triggered at epoch 21.
+2026-07-15 15:52:34,393  INFO      Threshold: 0.464 (balanced_acc=0.6385)
+2026-07-15 15:52:34,393  INFO      Temperature calibration skipped (synthetic data).
+2026-07-15 15:52:34,452  INFO      Training done in 337.6s | best_bal_acc=0.6294 | threshold=0.464 | temp=1.000
+2026-07-15 15:53:17,876  INFO        Epoch   5 | bal_acc=0.5976 acc=0.600 f1=0.639
+2026-07-15 15:54:01,829  INFO        Epoch  10 | bal_acc=0.5419 acc=0.550 f1=0.658
+2026-07-15 15:54:44,739  INFO        Epoch  15 | bal_acc=0.5763 acc=0.580 f1=0.636

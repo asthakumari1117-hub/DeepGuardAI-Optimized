@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+venv/
+.venv/
+env/
+
+# Databases & User Data
+*.db
+*.sqlite
+*.sqlite3
+
+# Large Feature Arrays & Caches
+*.npy
+*.npz
+*.pkl
+*.lnk
+pipeline_cache/
+optuna_efficientnet_tmp_models/
+tmp_trials/
+
+# Environment & Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Raw Dataset Videos
+videos/
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Large Model Weights & Checkpoints
+*.pth
+*.caffemodel

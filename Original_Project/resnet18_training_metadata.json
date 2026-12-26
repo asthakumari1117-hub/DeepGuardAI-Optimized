@@ -1,0 +1,28 @@
+{
+  "backbone": "ResNet18",
+  "total_samples": 2000,
+  "train_samples": 1400,
+  "val_samples": 300,
+  "test_samples": 300,
+  "epochs_run": 20,
+  "best_epoch": 5,
+  "best_val_bal_acc": 0.5967354563244974,
+  "test_accuracy": 0.6266666666666667,
+  "test_balanced_accuracy": 0.6180571021335353,
+  "test_precision": 0.6666666666666666,
+  "test_recall": 0.43356643356643354,
+  "test_f1": 0.5254237288135593,
+  "threshold": 0.3728813559322034,
+  "temperature": 1.171558141708374,
+  "hyperparameters": {
+    "hidden_dim": 384,
+    "num_layers": 3,
+    "attn_units": 384,
+    "dropout": 0.25,
+    "activation": "gelu",
+    "optimizer": "AdamW",
+    "scheduler": "CosineAnnealingLR",
+    "lr": 0.0003
+  },
+  "training_time_sec": 254.407808303833
+}

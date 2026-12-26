@@ -1,0 +1,23 @@
+======================================================================
+OPTUNA STUDY STATISTICS - ResNet18 BiLSTM Deepfake Detector
+======================================================================
+Study name            : resnet18_deepfake_lstm_tuning
+Total trials requested: 30
+  Completed            : 11
+  Pruned               : 19
+  Failed                : 0
+Total wall-clock time  : 0.28 hours (1014.6 s)
+
+Best trial number      : 3
+Best balanced accuracy  : 0.6433
+Best hyperparameters    :
+    hidden_dim     : 352
+    num_layers     : 1
+    dropout        : 0.5
+    attn_units     : 416
+    activation     : relu
+    lr             : 0.0008353610755311764
+    weight_decay   : 1.5030900645056805e-05
+    optimizer      : RMSprop
+    scheduler      : StepLR
+    epochs         : 55

@@ -1,0 +1,11 @@
+rank,trial_number,val_balanced_accuracy,hidden_dim,num_layers,dropout,lr,weight_decay,epochs,activation,attention_units,optimizer,scheduler
+1,0,0.6497954100693826,256,4,0.4,0.00039687933304443713,2.0513382630874486e-05,45,GELU (fixed in DeepfakeLSTM),128,AdamW (fixed in train_model),CosineAnnealingLR (fixed in train_model)
+2,3,0.6481497954100693,288,2,0.35,0.00013787764619353784,3.8396292998041685e-05,55,GELU (fixed in DeepfakeLSTM),144,AdamW (fixed in train_model),CosineAnnealingLR (fixed in train_model)
+3,8,0.6476160825475894,352,1,0.5,0.0005958443469672521,0.0007568292060167617,80,GELU (fixed in DeepfakeLSTM),176,AdamW (fixed in train_model),CosineAnnealingLR (fixed in train_model)
+4,5,0.6415228607009429,352,1,0.1,0.000888966790701893,0.0008536189862866829,75,GELU (fixed in DeepfakeLSTM),176,AdamW (fixed in train_model),CosineAnnealingLR (fixed in train_model)
+5,1,0.6283579434264366,128,4,0.35,0.0005105903209394755,1.0994335574766187e-05,80,GELU (fixed in DeepfakeLSTM),64,AdamW (fixed in train_model),CosineAnnealingLR (fixed in train_model)
+6,9,0.6252890944671767,352,4,0.1,0.0001570300837880671,1.2315571723666024e-05,50,GELU (fixed in DeepfakeLSTM),176,AdamW (fixed in train_model),CosineAnnealingLR (fixed in train_model)
+7,4,0.6193293008361501,288,4,0.15000000000000002,0.00032676417657817656,0.00015304852121831474,40,GELU (fixed in DeepfakeLSTM),144,AdamW (fixed in train_model),CosineAnnealingLR (fixed in train_model)
+8,7,0.6159491193737769,128,4,0.2,0.0004597505784732166,4.201672054372529e-05,60,GELU (fixed in DeepfakeLSTM),64,AdamW (fixed in train_model),CosineAnnealingLR (fixed in train_model)
+9,6,0.6157712150862835,224,1,0.4,0.00027551959649510803,1.7541893487450798e-05,60,GELU (fixed in DeepfakeLSTM),112,AdamW (fixed in train_model),CosineAnnealingLR (fixed in train_model)
+10,2,0.6107009428927237,448,1,0.15000000000000002,0.00015254729458052615,4.059611610484306e-05,60,GELU (fixed in DeepfakeLSTM),224,AdamW (fixed in train_model),CosineAnnealingLR (fixed in train_model)

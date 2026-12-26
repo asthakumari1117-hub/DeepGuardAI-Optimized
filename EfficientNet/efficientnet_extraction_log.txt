@@ -1,0 +1,97 @@
+2026-07-14 21:55:43,703  INFO      DNN face detector loaded.
+2026-07-14 21:55:47,764  INFO      EfficientNet-B0 extractor ready on cpu (frozen=True)
+2026-07-14 21:55:47,764  INFO      Running on device: cpu
+2026-07-14 21:55:47,782  INFO      Processing 1000 REAL videos with EfficientNet-B0...
+2026-07-14 21:56:49,744  WARNING   No face detected in 1 / 16 frames.
+2026-07-14 21:58:15,926  INFO        REAL: 50/1000 processed
+2026-07-14 22:00:57,286  INFO        REAL: 100/1000 processed
+2026-07-14 22:03:17,468  INFO        REAL: 150/1000 processed
+2026-07-14 22:06:04,589  INFO        REAL: 200/1000 processed
+2026-07-14 22:08:36,867  INFO        REAL: 250/1000 processed
+2026-07-14 22:11:18,883  INFO        REAL: 300/1000 processed
+2026-07-14 22:12:42,541  WARNING   No face detected in 2 / 16 frames.
+2026-07-14 22:13:34,892  WARNING   No face detected in 2 / 16 frames.
+2026-07-14 22:13:35,441  INFO        REAL: 350/1000 processed
+2026-07-14 22:14:40,512  WARNING   No face detected in 1 / 16 frames.
+2026-07-14 22:16:30,245  INFO        REAL: 400/1000 processed
+2026-07-14 22:19:08,341  WARNING   No face detected in 1 / 16 frames.
+2026-07-14 22:19:29,930  INFO        REAL: 450/1000 processed
+2026-07-14 22:21:35,508  WARNING   No face detected in 3 / 16 frames.
+2026-07-14 22:21:51,467  WARNING   No face detected in 1 / 16 frames.
+2026-07-14 22:22:13,973  INFO        REAL: 500/1000 processed
+2026-07-14 22:22:52,949  WARNING   No face detected in 2 / 16 frames.
+2026-07-14 22:25:03,118  INFO        REAL: 550/1000 processed
+2026-07-14 22:27:03,736  WARNING   No face detected in 4 / 16 frames.
+2026-07-14 22:28:16,916  INFO        REAL: 600/1000 processed
+2026-07-14 22:30:35,411  WARNING   No face detected in 1 / 16 frames.
+2026-07-14 22:31:12,617  INFO        REAL: 650/1000 processed
+2026-07-14 22:33:18,450  WARNING   No face detected in 1 / 16 frames.
+2026-07-14 22:33:59,554  INFO        REAL: 700/1000 processed
+2026-07-14 22:35:42,590  WARNING   No face detected in 2 / 16 frames.
+2026-07-14 22:36:33,493  WARNING   No face detected in 1 / 16 frames.
+2026-07-14 22:37:10,737  INFO        REAL: 750/1000 processed
+2026-07-14 22:40:06,839  INFO        REAL: 800/1000 processed
+2026-07-14 22:43:03,742  INFO        REAL: 850/1000 processed
+2026-07-14 22:44:16,416  WARNING   No face detected in 3 / 16 frames.
+2026-07-14 22:45:01,246  WARNING   No face detected in 14 / 16 frames.
+2026-07-14 22:46:06,867  INFO        REAL: 900/1000 processed
+2026-07-14 22:49:01,462  INFO        REAL: 950/1000 processed
+2026-07-14 22:50:43,399  WARNING   No face detected in 1 / 16 frames.
+2026-07-14 22:51:20,086  WARNING   No face detected in 2 / 16 frames.
+2026-07-14 22:51:40,414  INFO        REAL: 1000/1000 processed
+2026-07-14 22:51:40,414  INFO        REAL: 1000/1000 videos successfully processed.
+2026-07-14 22:51:40,449  INFO      Processing 1000 FAKE videos with EfficientNet-B0...
+2026-07-14 22:54:04,398  INFO        FAKE: 50/1000 processed
+2026-07-14 22:56:49,056  INFO        FAKE: 100/1000 processed
+2026-07-14 22:58:15,654  WARNING   No face detected in 1 / 16 frames.
+2026-07-14 22:59:10,508  INFO        FAKE: 150/1000 processed
+2026-07-14 23:02:03,058  INFO        FAKE: 200/1000 processed
+2026-07-14 23:02:10,291  WARNING   No face detected in 1 / 16 frames.
+2026-07-14 23:03:40,777  WARNING   No face detected in 1 / 16 frames.
+2026-07-14 23:04:46,972  INFO        FAKE: 250/1000 processed
+2026-07-14 23:07:30,782  INFO        FAKE: 300/1000 processed
+2026-07-14 23:08:54,946  WARNING   No face detected in 4 / 16 frames.
+2026-07-14 23:09:47,995  WARNING   No face detected in 3 / 16 frames.
+2026-07-14 23:09:48,545  INFO        FAKE: 350/1000 processed
+2026-07-14 23:10:57,112  WARNING   No face detected in 1 / 16 frames.
+2026-07-14 23:13:08,196  INFO        FAKE: 400/1000 processed
+2026-07-14 23:16:13,243  WARNING   No face detected in 3 / 16 frames.
+2026-07-14 23:16:32,810  WARNING   No face detected in 1 / 16 frames.
+2026-07-14 23:16:37,972  INFO        FAKE: 450/1000 processed
+2026-07-14 23:19:18,868  WARNING   No face detected in 3 / 16 frames.
+2026-07-14 23:19:45,640  INFO        FAKE: 500/1000 processed
+2026-07-14 23:20:32,603  WARNING   No face detected in 2 / 16 frames.
+2026-07-14 23:22:54,008  WARNING   No face detected in 1 / 16 frames.
+2026-07-14 23:23:04,185  INFO        FAKE: 550/1000 processed
+2026-07-14 23:27:10,802  INFO        FAKE: 600/1000 processed
+2026-07-14 23:28:17,301  WARNING   No face detected in 5 / 16 frames.
+2026-07-14 23:29:50,369  WARNING   No face detected in 3 / 16 frames.
+2026-07-14 23:30:41,189  INFO        FAKE: 650/1000 processed
+2026-07-14 23:32:52,857  WARNING   No face detected in 5 / 16 frames.
+2026-07-14 23:33:36,295  INFO        FAKE: 700/1000 processed
+2026-07-14 23:33:57,854  WARNING   No face detected in 1 / 16 frames.
+2026-07-14 23:35:21,435  WARNING   No face detected in 8 / 16 frames.
+2026-07-14 23:36:14,504  WARNING   No face detected in 1 / 16 frames.
+2026-07-14 23:36:53,242  INFO        FAKE: 750/1000 processed
+2026-07-14 23:39:19,619  WARNING   No face detected in 1 / 16 frames.
+2026-07-14 23:39:54,693  INFO        FAKE: 800/1000 processed
+2026-07-14 23:42:32,625  WARNING   No face detected in 1 / 16 frames.
+2026-07-14 23:42:58,554  INFO        FAKE: 850/1000 processed
+2026-07-14 23:44:14,385  WARNING   No face detected in 1 / 16 frames.
+2026-07-14 23:45:02,777  WARNING   No face detected in 11 / 16 frames.
+2026-07-14 23:46:13,501  INFO        FAKE: 900/1000 processed
+2026-07-14 23:47:57,124  WARNING   No face detected in 8 / 16 frames.
+2026-07-14 23:49:37,679  INFO        FAKE: 950/1000 processed
+2026-07-14 23:51:34,897  WARNING   No face detected in 1 / 16 frames.
+2026-07-14 23:52:15,772  WARNING   No face detected in 2 / 16 frames.
+2026-07-14 23:52:40,851  INFO        FAKE: 1000/1000 processed
+2026-07-14 23:52:40,853  INFO        FAKE: 1000/1000 videos successfully processed.
+2026-07-14 23:52:43,563  INFO      Saved efficientnet_features.npy (2000, 16, 1280)
+2026-07-14 23:52:43,589  INFO      Saved efficientnet_labels.npy (2000,)
+2026-07-14 23:52:43,594  INFO      ============================================================
+2026-07-14 23:52:43,594  INFO      EFFICIENTNET-B0 FEATURE EXTRACTION COMPLETE
+2026-07-14 23:52:43,594  INFO        Real videos : 1000
+2026-07-14 23:52:43,594  INFO        Fake videos : 1000
+2026-07-14 23:52:43,600  INFO        Feature dim : 1280 (ResNet18 pipeline uses 512)
+2026-07-14 23:52:43,600  INFO        Next step   : python train_efficientnet.py
+2026-07-14 23:52:43,600  INFO      ============================================================

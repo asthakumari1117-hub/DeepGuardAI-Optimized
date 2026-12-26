@@ -1,0 +1,221 @@
+DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=DeepGuard AI v2 - EfficientNet-B0 -- Classification Report
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+
+              precision    recall  f1-score   support
+
+        REAL       0.62      0.88      0.73       146
+        FAKE       0.81      0.50      0.62       154
+
+    accuracy                           0.68       300
+   macro avg       0.72      0.69      0.67       300
+weighted avg       0.72      0.68      0.67       300
+

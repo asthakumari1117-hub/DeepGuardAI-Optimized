@@ -1,0 +1,28 @@
+{
+  "model_path": "resnet18_trial24_best.pth",
+  "Accuracy": 0.6433333333333333,
+  "Balanced Accuracy": 0.6493951254225226,
+  "Precision": 0.7831325301204819,
+  "Recall": 0.42207792207792205,
+  "F1 Score": 0.5485232067510548,
+  "ROC-AUC": 0.7537359900373599,
+  "Confusion Matrix": [
+    [
+      128,
+      18
+    ],
+    [
+      89,
+      65
+    ]
+  ],
+  "TP": 65,
+  "TN": 128,
+  "FP": 18,
+  "FN": 89,
+  "Number of REAL videos": 146,
+  "Number of FAKE videos": 154,
+  "evaluable_videos": 300,
+  "errors_or_missing_files": 0,
+  "evaluation_time_sec": 5363.3147139549255
+}

@@ -1,0 +1,23 @@
+{
+    "best_config": {
+        "hidden_dim": 384,
+        "num_layers": 2,
+        "dropout": 0.3,
+        "bidirectional": true,
+        "attention_dim": 256,
+        "lr": 0.0005,
+        "weight_decay": 0.0001,
+        "batch_size": 16,
+        "epochs": 15
+    },
+    "best_metrics": {
+        "loss": 0.6631770573164287,
+        "accuracy": 0.61,
+        "precision": 0.5863874345549738,
+        "recall": 0.7466666666666667,
+        "f1": 0.656891495601173,
+        "train_loss": 0.5775523063811389,
+        "train_f1": 0.6782106782106783,
+        "epoch": 15
+    }
+}

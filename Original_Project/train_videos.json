@@ -1,0 +1,5602 @@
+[
+    {
+        "video_name": "631_551.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "285.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "268_269.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "747.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "390.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "166.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "656.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "260.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "863_853.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "115_939.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "239.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "426_287.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "887_275.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "642_635.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "697.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "250.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "422_695.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "048.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "282.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "072_037.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "627_658.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "347.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "700_813.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "045_889.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "448.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "591_605.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "357_432.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "796_740.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "139_130.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "047.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "935.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "681_711.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "214.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "080.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "556_588.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "263.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "175.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "435.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "107.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "766.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "717.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "269_268.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "581_697.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "599.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "785.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "651.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "483.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "070.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "060_088.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "332_051.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "475_265.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "795.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "581.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "417_496.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "343.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "797.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "419_824.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "180_105.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "461_250.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "027_009.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "569_921.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "890_837.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "985.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "980.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "381.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "028.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "759.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "334_318.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "376_381.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "472.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "260_331.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "180.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "414_385.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "229_247.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "435_456.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "231_663.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "824_419.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "580.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "124_085.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "290_240.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "085_124.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "416_342.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "882.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "578_636.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "660_634.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "656_666.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "285_136.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "593.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "184.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "361.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "174.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "484_415.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "609_596.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "150_153.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "502_504.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "111.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "248.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "944_032.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "443_514.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "811.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "533_450.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "222_168.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "595.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "606.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "150.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "771.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "598.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "384_932.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "950_836.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "265_475.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "283.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "734.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "580_524.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "476.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "554_572.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "141_161.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "492_325.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "163_031.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "657_644.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "436.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "742_775.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "996_056.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "761.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "759_755.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "323_302.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "837.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "063_041.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "208.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "993.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "703.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "898_922.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "103.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "890.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "276_185.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "596.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "872_873.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "302.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "005_010.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "309_303.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "365.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "504.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "146.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "407_374.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "489.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "612.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "337.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "607.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "329_327.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "468_470.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "011_805.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "976_954.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "083_213.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "425.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "237_236.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "088_060.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "541.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "677.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "848_894.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "671_677.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "305_513.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "125.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "940.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "125_038.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "963_879.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "757_573.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "914_899.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "896_128.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "911.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "261_254.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "741_731.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "075.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "252.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "471_455.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "340.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "140.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "747_854.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "549.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "166_167.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "551.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "152.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "852_834.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "473_366.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "532.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "071_054.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "070_057.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "692.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "756.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "216_164.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "255_214.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "645_688.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "563.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "441_439.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "471.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "552.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "030.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "842_714.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "106_198.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "283_313.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "043_110.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "554.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "389_480.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "203_201.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "167_166.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "897_969.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "858.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "241_210.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "983_113.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "903_792.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "304.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "198.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "516.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "933_925.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "300_304.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "359_317.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "544.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "826_833.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "148_133.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "681.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "879.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "427.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "831_508.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "234.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "082.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "876_891.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "746_571.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "997.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "936_931.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "909_857.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "469_481.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "538.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "871.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "369_316.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "506.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "520_542.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "790.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "315.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "895_915.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "415.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "965.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "713.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "602.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "699.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "235.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "223.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "026_012.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "424_408.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "997_040.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "250_461.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "478_506.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "131.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "662_641.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "762_832.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "540_536.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "939.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "335_277.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "662.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "679.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "549_531.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "909.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "225_151.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "780_869.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "521_517.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "334.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "298.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "941.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "743.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "971.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "874.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "720.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "547.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "773.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "485_425.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "209.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "379.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "084_042.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "694.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "698.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "149_152.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "731_741.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "358_380.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "663.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "232.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "888_937.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "910_911.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "020.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "868_949.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "717_684.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "298_279.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "003_000.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "338.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "364_440.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "458_722.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "498_433.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "205_184.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "175_159.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "823.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "462_467.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "289.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "342.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "077_100.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "412_274.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "431_447.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "894_848.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "352_319.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "825_074.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "659.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "134.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "357.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "336_338.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "637_427.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "393.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "145_299.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "454.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "044.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "728.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "584_823.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "025.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "691.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "060.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "339_392.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "660.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "370_483.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "572.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "958_956.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "119.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "203.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "562_626.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "110_043.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "463.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "120_118.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "687_615.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "274.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "130_139.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "465_482.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "546.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "719.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "350.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "220.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "942_943.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "017_803.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "144_122.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "116.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "683.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "343_363.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "946.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "143.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "144.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "551_631.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "051.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "518.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "976.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "491_226.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "599_585.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "036_035.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "209_016.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "319.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "083.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "686.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "406.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "733_935.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "865_739.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "993_989.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "391_406.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "395.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "276.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "809_799.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "797_844.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "406_391.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "841.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "971_564.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "224_197.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "004.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "515_519.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "701.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "782_787.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "812.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "907.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "112_892.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "969.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "510.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "776_676.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "644_657.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "129.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "254.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "583_558.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "899_914.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "438_434.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "326_501.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "171.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "695_422.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "502.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "892_112.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "934.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "192.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "197_224.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "680_486.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "288_321.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "284.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "784.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "866_878.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "689_690.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "640.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "880.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "397_602.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "872.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "729.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "479_706.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "267.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "557.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "738.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "352.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "843.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "664.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "319_352.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "639.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "045.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "189_200.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "940_941.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "790_014.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "683_607.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "548_632.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "959.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "881_856.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "803.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "368_378.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "947.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "160_928.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "010.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "355_748.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "874_291.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "008.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "830_828.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "772.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "419.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "935_733.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "930_763.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "682_669.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "719_737.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "378_368.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "875_979.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "026.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "979_875.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "241.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "800.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "086.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "031.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "927.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "449_451.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "297_270.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "309.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "767.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "843_859.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "371.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "919_015.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "937.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "898.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "067_025.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "877.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "696.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "217.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "585.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "912.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "425_485.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "804.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "702.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "036.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "576_155.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "470.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "038.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "899.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "021.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "156_243.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "001.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "902.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "169.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "748.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "810.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "722_458.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "067.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "246_258.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "995_233.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "679_665.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "487_477.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "638_640.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "346.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "038_125.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "434.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "690_689.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "069_961.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "630.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "029_048.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "453_402.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "579.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "978_975.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "136.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "923.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "933.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "722.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "740_796.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "090_086.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "868.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "230.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "921.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "321_288.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "158.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "665_679.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "783.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "862_047.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "313_283.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "870_001.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "455_471.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "284_263.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "702_612.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "104_126.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "788_710.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "306.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "292_294.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "666.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "394.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "608.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "537_563.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "591.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "718_972.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "688_645.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "262_301.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "233.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "014_790.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "258_246.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "077.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "772_708.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "567.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "017.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "380.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "518_131.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "187.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "817_827.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "185.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "848.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "882_952.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "674_744.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "693.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "902_901.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "050.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "991.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "012.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "643.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "610.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "295_099.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "138.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "222.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "370.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "429.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "846_845.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "213_083.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "542.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "924.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "321.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "548.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "378.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "134_192.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "990_008.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "975_978.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "613_685.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "676_776.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "444.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "659_749.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "096_101.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "674.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "066.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "230_204.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "969_897.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "258.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "726.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "853.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "113.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "172.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "418.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "430_459.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "101_096.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "127.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "776.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "183_253.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "217_117.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "585_599.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "677_671.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "892.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "901_902.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "631.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "178_598.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "016_209.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "044_945.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "818.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "130.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "606_567.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "866.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "553.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "385_414.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "221_206.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "800_840.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "929_962.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "474_281.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "905.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "140_143.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "237.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "822_244.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "023.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "904_046.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "069.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "967.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "121_093.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "751_752.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "278.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "860.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "492.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "098.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "546_621.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "509.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "957.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "600_505.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "938_987.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "238.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "356.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "049_946.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "972_718.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "670_661.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "655.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "043.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "885.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "324.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "734_699.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "947_951.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "363.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "777_745.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "014.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "811_920.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "354.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "168.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "107_109.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "277_335.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "231.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "090.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "142.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "430.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "693_698.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "792.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "305.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "945.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "845.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "091.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "748_355.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "751.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "876.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "344.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "186.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "400.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "031_163.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "061_080.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "467.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "493_538.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "367.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "418_507.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "955_078.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "242_182.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "828_830.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "431.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "520.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "053.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "330_162.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "033.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "934_918.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "116_091.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "132_007.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "614.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "293.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "476_400.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "966_988.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "556.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "213.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "135.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "176_190.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "012_026.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "685_613.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "884.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "913_893.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "375_251.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "536_540.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "755.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "793.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "706_479.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "657.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "100.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "388_308.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "157.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "256_146.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "773_652.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "152_149.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "312.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "148.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "057.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "226_491.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "453.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "844_797.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "781_806.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "578.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "900.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "505.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "680.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "386_154.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "459_430.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "350_349.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "647.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "408.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "185_276.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "331_260.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "915_895.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "972.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "858_861.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "103_082.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "040_997.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "530.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "859_843.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "162_330.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "636_578.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "219.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "974.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "197.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "216.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "684_717.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "481_469.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "973_970.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "423_421.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "272_396.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "755_759.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "273.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "475.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "912_927.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "802.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "382_409.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "531.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "711.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "992.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "123.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "059_050.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "765_867.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "110.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "333_377.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "292.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "227_169.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "254_261.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "062.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "506_478.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "605_591.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "737.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "942.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "716_712.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "847.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "446_667.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "835.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "225.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "151_225.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "636.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "325_492.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "745.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "980_992.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "457.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "791_770.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "653_601.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "024_073.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "400_476.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "967_984.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "854.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "469.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "511_472.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "831.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "179.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "433.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "473.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "195.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "493.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "820_818.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "932_384.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "040.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "190_176.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "724_725.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "573.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "729_727.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "463_464.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "565_589.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "052_108.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "720_672.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "538_493.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "684.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "177_211.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "243_156.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "501.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "991_064.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "420.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "088.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "691_732.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "307.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "495_512.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "133.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "445_494.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "322.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "010_005.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "073_024.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "987_938.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "055.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "833_826.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "619.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "235_194.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "537.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "000.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "096.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "188_191.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "004_982.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "954_976.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "923_023.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "897.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "451_449.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "274_412.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "455.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "604_703.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "714_842.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "101.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "808.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "931_936.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "694_767.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "173.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "263_284.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "833.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "685.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "450_533.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "744.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "310.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "002.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "768_793.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "829.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "474.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "097.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "112.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "353.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "710_788.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "421.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "615.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "165_137.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "705.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "571.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "486_680.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "982_004.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "864.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "484.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "033_097.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "710.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "953.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "159_175.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "424.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "398_457.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "328_320.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "434_438.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "126_104.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "395_401.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "741.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "632.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "011.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "730_815.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "597_595.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "574_547.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "609.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "608_675.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "387.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "380_358.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "270_297.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "676.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "688.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "068.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "863.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "236.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "075_977.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "875.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "871_814.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "389.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "716.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "896.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "061.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "786_819.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "373_394.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "360_437.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "472_511.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "945_044.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "128.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "725_724.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "715.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "625_650.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "029.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "750_743.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "922_898.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "001_870.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "589_565.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "514.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "109_107.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "529.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "817.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "354_362.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "482_465.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "156.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "432_357.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "006.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "021_312.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "268.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "586_223.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "943_942.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "864_839.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "936.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "891_876.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "071.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "079_076.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "601.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "763_930.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "641_662.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "126.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "176.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "477.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "229.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "865.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "129_127.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "508.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "859.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "850.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "881.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "187_234.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "567_606.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "108_052.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "850_764.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "821_812.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "461.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "344_020.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "331.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "981.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "488_399.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "087.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "035_036.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "514_443.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "191_188.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "169_227.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "097_033.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "281.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "651_835.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "798_778.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "304_300.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "273_807.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "396.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "723.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "132.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "388.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "157_245.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "368.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "062_066.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "122_144.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "907_795.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "801_855.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "479.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "583.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "611_760.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "170_186.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "318_334.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "253.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "619_620.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "877_886.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "151.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "164_216.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "921_569.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "786.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "989_993.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "960_999.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "615_687.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "682.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "648.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "347_314.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "819.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "405_393.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "883.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "153_150.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "983.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "452_550.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "513.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "917.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "403_497.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "536.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "094.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "956.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "539.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "243.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "154_386.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "563_537.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "517_521.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "511.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "207_908.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "218.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "053_095.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "799_809.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "171_173.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "245.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "981_985.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "494_445.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "625.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "964.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "626.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "195_442.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "496_417.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "550.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "422.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "853_863.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "078.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "259.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "596_609.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "147.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "622_647.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "369.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "632_548.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "834_852.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "673.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "769_784.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "495.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "796.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "950.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "775.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "054_071.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "792_903.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "999.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "968.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "523_541.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "970.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "653.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "789.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "778_798.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "244.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "558.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "302_323.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "678.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "928_160.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "336.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "588.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "024.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "906_847.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "232_248.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "891.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "411_410.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "433_498.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "007.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "765.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "080_061.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "701_579.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "035.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "795_907.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "728_673.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "271_264.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "603.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "739_865.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "802_885.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "337_522.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "889_045.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "885_802.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "328.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "297.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "202_348.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "886_877.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "312_021.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "913.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "783_916.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "777.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "326.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "155_576.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "555_516.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "700.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "015.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "944.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "671.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "374.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "805_011.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "447.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "754_758.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "332.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "201.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "379_158.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "480.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "480_389.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "586.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "895.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "340_341.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "224.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "699_734.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "743_750.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "946_049.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "998_561.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "027.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "415_484.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "256.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "403.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "975.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "905_860.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "244_822.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "202.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "360.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "954.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "982.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "906.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "731.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "223_586.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "757.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "327.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "704.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "372_413.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "498.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "804_738.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "842.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "618.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "627.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "920.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "964_174.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "079.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "078_955.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "426.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "517.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "142_138.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "582.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "193.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "064.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "401_395.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "382.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "794_779.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "827.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "823_584.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "009.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "466_428.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "914.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "299.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "629.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "958.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "248_232.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "742.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "174_964.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "266_252.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "924_917.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "724.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "952_882.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "318.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "345_259.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "030_193.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "385.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "199.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "468.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "856.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "986_994.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "543_559.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "779_794.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "269.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "884_968.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "855_801.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "603_575.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "262.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "928.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "764_850.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "490_534.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "762.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "588_556.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "807_273.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "377.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "736.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "206.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "120.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "115.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "341.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "814.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "521.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "267_286.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "441.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "793_768.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "768.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "154.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "616_614.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "745_777.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "612_702.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "367_371.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "994.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "272.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "457_398.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "839.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "649.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "634.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "204_230.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "105_180.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "587_535.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "131_518.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "818_820.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "822.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "737_719.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "961_069.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "413.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "439.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "221.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "193_030.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "988.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "208_215.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "753.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "470_468.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "143_140.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "072.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "330.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "341_340.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "291.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "711_681.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "196.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "849.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "057_070.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "826.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "808_829.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "774_735.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "448_361.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "618_629.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "620_619.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "512.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "668.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "540.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "752_751.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "000_003.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "387_311.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "240.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "121.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "288.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "074.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "592.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "968_884.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "932.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "569.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "018.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "613.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "402.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "095_053.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "104.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "589.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "590_034.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "002_006.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "937_888.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "904.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "939_115.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "204.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "646.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "092.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "787_782.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "164.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "445.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "740.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "022.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "374_407.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "789_753.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "761_766.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "228.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "086_090.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "635.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "255.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "194.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "916.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "293_296.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "849_771.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "409.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "068_028.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "163.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "623.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "869_780.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "153.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "417.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "725.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "782.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "056.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "428_466.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "754.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "857.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "311_387.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "697_581.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "249_280.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "566_617.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "303_309.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "437_360.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "206_221.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "535_587.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "064_991.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "386.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "870.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "994_986.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "114.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "775_742.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "526.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "348_202.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "640_638.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "785_736.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "918.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "486.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "996.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "590.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "824.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "228_289.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "678_460.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "496.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "774.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "879_963.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "200_189.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "628_568.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "085.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "299_145.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "873_872.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "159.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "832_762.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "929.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "666_656.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "074_825.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "941_940.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "373.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "405.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "989.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "032_944.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "384.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "732_691.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "322_315.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "801.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "620.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "901.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "598_178.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "654_648.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "794.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "988_966.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "908_207.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "791.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "605.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "447_431.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "155.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "847_906.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "990.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "271.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "803_017.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "977_075.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "766_761.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "303.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "925.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "183.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "652.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "464.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "478.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "714.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "577.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "503_756.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "124.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "951_947.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "059.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "541_523.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "531_549.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "482.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "006_002.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "708.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "698_693.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "576.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "920_811.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "903.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "239_218.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "392_339.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "963.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "832.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "758.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "404_429.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "582_172.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "644.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "439_441.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "650.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "880_135.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "046.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "082_103.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "565.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "050_059.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "758_754.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "943.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "670.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "192_134.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "399.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "712.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "196_310.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "617_566.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "887.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "282_238.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "707_705.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "813.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "168_222.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "412.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "570_624.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "188.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "137.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "616.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "015_919.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "560_557.mp4",
+        "class": "FAKE"
+    },
+    {
+        "video_name": "226.mp4",
+        "class": "REAL"
+    },
+    {
+        "video_name": "965_948.mp4",
+        "class": "FAKE"
+    }
+]

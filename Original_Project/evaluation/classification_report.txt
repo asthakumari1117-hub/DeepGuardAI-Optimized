@@ -1,0 +1,221 @@
+DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=DeepGuard AI v2 - ResNet18 Trial-24 -- Classification Report
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+Evaluable videos : 300  (REAL=146, FAKE=154, errors/missing=0)
+=
+
+              precision    recall  f1-score   support
+
+        Real       0.59      0.88      0.71       146
+        Fake       0.78      0.42      0.55       154
+
+    accuracy                           0.64       300
+   macro avg       0.69      0.65      0.63       300
+weighted avg       0.69      0.64      0.62       300
+

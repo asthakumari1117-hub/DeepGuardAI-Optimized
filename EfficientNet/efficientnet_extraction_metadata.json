@@ -1,0 +1,11 @@
+{
+  "train_count": 1400,
+  "val_count": 300,
+  "test_count": 300,
+  "n_real_videos": 1000,
+  "n_fake_videos": 1000,
+  "feature_dim": 1280,
+  "timesteps": 16,
+  "extracted_at": "2026-07-14T23:52:43.589703",
+  "backbone": "efficientnet_b0"
+}
