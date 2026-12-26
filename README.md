@@ -145,6 +145,23 @@ Multiple trial configurations were evaluated, the **top-10 configurations** were
 
 ---
 
+## 🌐 Independent External Evaluation (Celeb-DF v2 — 518 Unseen Videos)
+
+All 5 frozen models were evaluated on the official **Celeb-DF v2** test set (`518` videos: `178` REAL, `340` FAKE) with zero retraining or threshold tuning:
+
+| Model | Accuracy | Balanced Acc | Precision | Recall | Specificity | F1-score | ROC-AUC | PR-AUC | FP | FN |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| **ResNet18 Baseline** | 64.48% | 53.94% | 67.73% | 87.65% | 20.22% | 76.41% | 52.48% | 65.48% | 142 | 42 |
+| **ResNet18 Trial 24** | 57.72% | 53.34% | 67.95% | 67.35% | 39.33% | 67.65% | 51.28% | 64.51% | 108 | 111 |
+| **ResNet50 Trial 21** | 37.07% | 50.05% | 65.91% | 8.53% | 91.57% | 15.10% | 50.14% | 65.82% | 15 | 311 |
+| **EfficientNet-B0** | 53.47% | 53.58% | 68.82% | 53.24% | 53.93% | 60.03% | 55.22% | **69.77%** | 82 | 159 |
+| **Calibrated Ensemble (3-Model)** | 59.85% | **54.15%** | 68.33% | 72.35% | 35.96% | 70.29% | **55.47%** | 68.86% | 114 | 94 |
+
+- **Calibrated Ensemble (`INCONCLUSIVE` ±0.050 band):** Coverage = `77.41%`, Abstention = `22.59%`, Accuracy on Decided = `61.10%`.
+- **Key Takeaway:** Cross-dataset generalization from the 2,000-video training set to Celeb-DF v2 drops ROC-AUC from `77.08%` to `55.47%` because the CNN backbones are frozen on ImageNet weights. Joint CNN + BiLSTM fine-tuning (Option B, backed up at `Option_B_Training_Backup`) is required to learn generalizable manipulation artifacts.
+
+---
+
 ## 💡 Explainable AI & Application Features
 
 - **Explainable AI (`xai_analysis.py`):** Highlights frame-level attention and spatial cues contributing to the prediction.
