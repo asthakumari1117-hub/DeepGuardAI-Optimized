@@ -288,8 +288,9 @@ class DeepfakePipeline:
                 pred, fake_p, real_p, conf, self.threshold)
 
         except Exception as exc:
+            import traceback as _tb
             logger.error("Pipeline error: %s", exc, exc_info=True)
-            result["error"] = str(exc)
+            result["error"] = f"{exc}\n\n{_tb.format_exc()}"
 
         return result
 
