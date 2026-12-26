@@ -135,12 +135,19 @@ def nav(page):
 def get_pipeline():
     from lstm_training import BEST_MODEL_PATH
     if not os.path.exists(BEST_MODEL_PATH):
-        _bootstrap_model()
+        msg = (
+            f"Trained model checkpoint not found at '{BEST_MODEL_PATH}'. "
+            "Synthetic demo fallback is disabled in production."
+        )
+        logger.error(msg)
+        st.error(f"❌ {msg}")
+        return None
     try:
         from lstm_inference import DeepfakePipeline
         return DeepfakePipeline(BEST_MODEL_PATH)
     except Exception as e:
         logger.error("Pipeline load error: %s", e)
+        st.error(f"❌ Pipeline failed to load: {e}")
         return None
 
 def _bootstrap_model():
