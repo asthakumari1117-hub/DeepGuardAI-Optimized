@@ -1058,6 +1058,7 @@ def _render_result(result, user):
 
     if error:
         st.error(f"⚠️ Pipeline error: {error}")
+        return
 
     st.markdown("<br>", unsafe_allow_html=True)
     st.markdown("<div class='dg-section'>🎯 DETECTION RESULT</div>",
